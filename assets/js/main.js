@@ -4,6 +4,10 @@
   const $ = (sel, el = document) => el.querySelector(sel);
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  // Celular ou tela estreita: parede mais leve (menos rabiscos, menos ícones flutuando)
+  const lite = !finePointer || window.innerWidth < 760;
+  // Versão dos arquivos (?v=commit, posta pelo deploy) para os scripts carregados depois
+  const VERSION = (document.currentScript && document.currentScript.src.split('?v=')[1]) || '';
   const ICON_NAMES = Object.keys(window.ICONS);
   const NEON = ['#ff3d7f', '#2de2ff', '#8bff5a', '#ffd23f', '#ff8a3d', '#a77bff'];
   const WORDS = ['PRESS START', '1UP', 'GAME OVER', 'HI-SCORE', 'LEVEL UP', '+100', 'READY?', 'COMBO x3',
@@ -78,7 +82,9 @@
     if (btn.dataset.url) {
       afterImpact(() => { window.location.href = btn.dataset.url; });
     } else if (btn.dataset.soon) {
-      toast.show('Tá no forno!'); // cabe em ~12 letras: o toast tem uma linha só
+      // cabe em ~12 letras: o toast tem uma linha só
+      loadExtras();
+      customElements.whenDefined('sakuga-toast').then(() => toast.show('Tá no forno!'));
     }
   });
 
@@ -87,7 +93,7 @@
   });
 
   /* Abas: filtram as janelas por gênero; "Todos" mostra também a janela do próximo jogo */
-  const panel = $('#windows');
+  const panel = $('#painel');
   $('#filtro').addEventListener('change', (e) => {
     const { value, label } = e.detail;
     panel.setAttribute('aria-label', value === 'todos' ? 'Todos os jogos' : `Jogos de ${label}`);
@@ -95,6 +101,28 @@
       w.hidden = value !== 'todos' && w.dataset.cat !== value;
     });
   });
+
+  /* Abas, tooltip e aviso só carregam quando a vitrine se aproxima (ou com o navegador ocioso):
+     a primeira tela no celular precisa só do letreiro e do botão */
+  let extrasLoaded = false;
+  function loadExtras() {
+    if (extrasLoaded) return;
+    extrasLoaded = true;
+    ['tabs', 'tooltip', 'toast'].forEach((name) => {
+      const sc = document.createElement('script');
+      sc.src = `assets/vendor/sakuga-vfx/${name}.js${VERSION ? `?v=${VERSION}` : ''}`;
+      sc.async = false; // mantém a ordem: o primeiro arquivo define o núcleo compartilhado
+      document.body.appendChild(sc);
+    });
+  }
+  if ('IntersectionObserver' in window) {
+    const near = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) { near.disconnect(); loadExtras(); }
+    }, { rootMargin: '600px 0px' });
+    near.observe($('#vitrine'));
+  }
+  const whenIdle = window.requestIdleCallback || ((fn) => setTimeout(fn, 1500));
+  window.addEventListener('load', () => whenIdle(loadExtras, { timeout: 4000 }));
 
   /* Janelas entram em cascata quando aparecem na tela */
   const wins = document.querySelectorAll('.win');
@@ -124,7 +152,7 @@
 
   function buildMural(L) {
     const r = seeded(L.seed);
-    const cell = L.w < 760 ? 78 : 104;
+    const cell = lite ? 100 : 104;
     const cols = Math.ceil(L.w / cell);
     const rows = Math.ceil(L.h / cell);
     let out = '';
@@ -149,7 +177,7 @@
           out += `<text x="${px}" y="${py}" font-size="${fs}" transform="rotate(${rot} ${px} ${py})"${pixel ? '' : ' class="v"'}>${pick(r, WORDS)}</text>`;
         }
         // Rabiscos miúdos que preenchem os vãos, como num mural pintado à mão
-        const fillers = roll >= 0.92 ? 3 : (r() < 0.6 ? 1 : 0);
+        const fillers = roll >= 0.92 ? (lite ? 2 : 3) : (r() < (lite ? 0.35 : 0.6) ? 1 : 0);
         for (let k = 0; k < fillers; k++) {
           const fx = n1(cx + 6 + r() * (cell - 12));
           const fy = n1(cy + 6 + r() * (cell - 12));
@@ -171,7 +199,9 @@
   function buildFloats(L) {
     const r = seeded(L.seed);
     const near = L.name === 'near';
-    const count = Math.max(near ? 3 : 8, Math.round(L.h / (near ? 520 : 165)));
+    const count = lite
+      ? Math.max(near ? 2 : 6, Math.round(L.h / (near ? 900 : 260)))
+      : Math.max(near ? 3 : 8, Math.round(L.h / (near ? 520 : 165)));
     const margin = Math.max(near ? 120 : 150, (L.w - 1120) / 2);
     const colors = [...NEON].sort(() => r() - 0.5);
     let html = '';
@@ -212,10 +242,15 @@
       L.el.style.width = `${L.w}px`;
       L.el.style.height = `${L.h}px`;
       // Só redesenha se a largura mudou bastante ou se a camada cresceu além do que já foi desenhado
+      // Desenha com 20% de folga na altura: no celular a barra de endereço some ao rolar e muda
+      // a altura da janela; sem folga a parede seria redesenhada no meio da rolagem
       if (Math.abs(L.w - L.builtW) > 80 || L.h > L.builtH) {
+        const h = L.h;
+        L.h = Math.ceil(h * 1.2);
         if (L.name === 'mural') buildMural(L); else buildFloats(L);
         L.builtW = L.w;
         L.builtH = L.h;
+        L.h = h;
       }
     });
   }
@@ -249,9 +284,10 @@
     }
   }
 
-  layout();
+  // A parede é decoração: monta depois do primeiro desenho da página, para não atrasar o letreiro
+  const afterPaint = (fn) => requestAnimationFrame(() => setTimeout(fn, 0));
+  afterPaint(() => { layout(); kick(); });
   if (!reduceMotion) {
-    kick();
     window.addEventListener('scroll', kick, { passive: true });
     if (finePointer) {
       window.addEventListener('pointermove', (e) => {

@@ -8,9 +8,10 @@
   <meta name="description" content="Games Dellanio: a vitrine dos jogos criados por Dellanio.">
   <meta name="theme-color" content="#16131c">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316131c'/%3E%3Cpath d='M16 22h32a11 11 0 0 1 10.8 9l2.6 14.6a6.5 6.5 0 0 1-11 5.6L44 45H20l-6.4 6.2a6.5 6.5 0 0 1-11-5.6L5.2 31A11 11 0 0 1 16 22z' fill='none' stroke='%23ff3d7f' stroke-width='4'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Monoton&family=Press+Start+2P&family=VT323&display=swap">
+  <!-- Fontes servidas pelo próprio site; a do letreiro (maior elemento da primeira tela) é pedida antes de tudo -->
+  <link rel="preload" href="assets/fonts/monoton-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/press-start-2p-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/vt323-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -29,7 +30,7 @@
   <a class="skip" href="#vitrine">Pular para a vitrine</a>
 
   <header class="top">
-    <a class="logo" href="#topo" aria-label="Games Dellanio, início">
+    <a class="logo" href="#topo" aria-label="GD: Games Dellanio, início">
       <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-controller"/></svg>
       <span>GD</span>
     </a>
@@ -72,7 +73,9 @@
           </sakuga-tabs>
         </div>
       </div>
-      <ul class="windows" id="windows" role="tabpanel" aria-label="Todos os jogos"></ul>
+      <div id="painel" role="tabpanel" aria-label="Todos os jogos">
+        <ul class="windows" id="windows"></ul>
+      </div>
     </section>
 
     <section id="cardapio" class="menu" aria-labelledby="cardapio-titulo">
@@ -95,14 +98,13 @@
   <!-- Avisos rápidos (ex.: jogo que ainda não saiu) -->
   <sakuga-toast id="aviso" class="toast" duration="2.8"></sakuga-toast>
 
-  <!-- Componentes Sakuga VFX (MIT): ver assets/vendor/sakuga-vfx/SOURCE.md -->
-  <script src="assets/vendor/sakuga-vfx/button.js"></script>
-  <script src="assets/vendor/sakuga-vfx/tabs.js"></script>
-  <script src="assets/vendor/sakuga-vfx/tooltip.js"></script>
-  <script src="assets/vendor/sakuga-vfx/toast.js"></script>
-  <script src="assets/js/icons.js"></script>
-  <script src="assets/js/covers.js"></script>
-  <script src="assets/js/games.js"></script>
-  <script src="assets/js/main.js"></script>
+  <!-- Componentes Sakuga VFX (MIT): ver assets/vendor/sakuga-vfx/SOURCE.md.
+       Só o botão carrega de início (está na primeira tela); abas, tooltip e aviso
+       são carregados por main.js quando a vitrine se aproxima. -->
+  <script defer src="assets/vendor/sakuga-vfx/button.js"></script>
+  <script defer src="assets/js/icons.js"></script>
+  <script defer src="assets/js/covers.js"></script>
+  <script defer src="assets/js/games.js"></script>
+  <script defer src="assets/js/main.js"></script>
 </body>
 </html>
