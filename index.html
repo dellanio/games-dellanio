@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Games Dellanio</title>
+  <meta name="claude:search" content="Página inicial de uma plataforma de games pessoal, com letreiro neon e uma parede escura cheia de rabiscos de ícones de videogame em camadas com parallax. No centro, janelas de vitrine estilo sistema retrô mostram os jogos do autor com capa ilustrada, status e botão de jogar. Lembra parede de lanchonete arcade, fliperama ou portfólio de jogos indie em pixel art.">
+  <meta name="description" content="Games Dellanio: a vitrine dos jogos criados por Dellanio.">
+  <meta name="theme-color" content="#16131c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2316131c'/%3E%3Cpath d='M16 22h32a11 11 0 0 1 10.8 9l2.6 14.6a6.5 6.5 0 0 1-11 5.6L44 45H20l-6.4 6.2a6.5 6.5 0 0 1-11-5.6L5.2 31A11 11 0 0 1 16 22z' fill='none' stroke='%23ff3d7f' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Monoton&family=Press+Start+2P&family=VT323&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Biblioteca de ícones (preenchida por main.js a partir de icons.js) -->
+  <svg class="sr-defs" aria-hidden="true" focusable="false"><defs id="icon-defs"></defs></svg>
+
+  <!-- A parede: mural de rabiscos, ícones neon e ícones de primeiro plano, cada um numa profundidade -->
+  <div class="scene" aria-hidden="true">
+    <div class="layer layer--mural" data-depth="mural"><svg class="mural" xmlns="http://www.w3.org/2000/svg"></svg></div>
+    <div class="layer layer--mid" data-depth="mid"></div>
+    <div class="light"></div>
+    <div class="layer layer--near" data-depth="near"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <a class="skip" href="#vitrine">Pular para a vitrine</a>
+
+  <header class="top">
+    <a class="logo" href="#topo" aria-label="Games Dellanio, início">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-controller"/></svg>
+      <span>GD</span>
+    </a>
+    <nav aria-label="Seções">
+      <a href="#vitrine">Vitrine</a>
+      <a href="#cardapio">Cardápio</a>
+    </nav>
+  </header>
+
+  <main id="topo">
+    <section class="hero">
+      <h1 class="sign" aria-label="Games Dellanio">
+        <span class="sign__games" aria-hidden="true">G<span class="flicker">a</span>mes</span>
+        <span class="sign__name" aria-hidden="true">DELLANIO</span>
+      </h1>
+      <p class="tagline">O fliperama da casa. Escolha uma janela e aperte start.</p>
+      <a class="cta" href="#vitrine">
+        Ver a vitrine
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 2h2v7h4v2h-2v2h-2v2H7v-2H5v-2H3V9h4z"/></svg>
+      </a>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>★ PRESS START</span><span>★ VITRINE ABERTA</span><span>★ JOGOS FEITOS À MÃO</span><span>★ INSIRA SUA FICHA</span><span>★ NOVIDADE SAINDO DO FORNO</span><span>★ HI-SCORE 999999</span>
+        <span>★ PRESS START</span><span>★ VITRINE ABERTA</span><span>★ JOGOS FEITOS À MÃO</span><span>★ INSIRA SUA FICHA</span><span>★ NOVIDADE SAINDO DO FORNO</span><span>★ HI-SCORE 999999</span>
+      </div>
+    </div>
+
+    <section id="vitrine" class="showcase" aria-labelledby="vitrine-titulo">
+      <div class="section-head">
+        <h2 id="vitrine-titulo">Vitrine</h2>
+        <p>Os jogos que eu criei, cada um na sua janela.</p>
+      </div>
+      <ul class="windows" id="windows"></ul>
+    </section>
+
+    <section id="cardapio" class="menu" aria-labelledby="cardapio-titulo">
+      <div class="board">
+        <h2 id="cardapio-titulo">Cardápio da casa</h2>
+        <ul class="board__list" id="menu-list"></ul>
+        <p class="board__note">Pratos servidos quentes, direto do editor de código.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__checker" aria-hidden="true"></div>
+    <div class="foot__inner">
+      <strong>GAMES DELLANIO</strong>
+      <p>© <span id="year">2026</span> · Jogos feitos por Dellanio.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/covers.js"></script>
+  <script src="assets/js/games.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
