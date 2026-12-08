@@ -46,10 +46,7 @@
         <span class="sign__name" aria-hidden="true">DELLANIO</span>
       </h1>
       <p class="tagline">O fliperama da casa. Escolha uma janela e aperte start.</p>
-      <a class="cta" href="#vitrine">
-        Ver a vitrine
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M7 2h2v7h4v2h-2v2h-2v2H7v-2H5v-2H3V9h4z"/></svg>
-      </a>
+      <sakuga-button class="cta" id="cta">Ver a vitrine</sakuga-button>
     </section>
 
     <div class="ticker" aria-hidden="true">
@@ -62,9 +59,20 @@
     <section id="vitrine" class="showcase" aria-labelledby="vitrine-titulo">
       <div class="section-head">
         <h2 id="vitrine-titulo">Vitrine</h2>
-        <p>Os jogos que eu criei, cada um na sua janela.</p>
+        <p class="section-head__sub">
+          Os jogos que eu criei, cada um na sua janela.
+          <sakuga-tooltip label="O que quer dizer cada status"
+            text="Quase pronto: falta pouco. Em desenvolvimento: sendo feito agora. Em design: ainda no papel. Protótipo: versão de teste."></sakuga-tooltip>
+        </p>
+        <div class="filter">
+          <sakuga-tabs id="filtro" label="Filtrar jogos por gênero">
+            <option value="todos">Todos</option>
+            <option value="estrategia">Estratégia</option>
+            <option value="acao">Ação</option>
+          </sakuga-tabs>
+        </div>
       </div>
-      <ul class="windows" id="windows"></ul>
+      <ul class="windows" id="windows" role="tabpanel" aria-label="Todos os jogos"></ul>
     </section>
 
     <section id="cardapio" class="menu" aria-labelledby="cardapio-titulo">
@@ -84,6 +92,14 @@
     </div>
   </footer>
 
+  <!-- Avisos rápidos (ex.: jogo que ainda não saiu) -->
+  <sakuga-toast id="aviso" class="toast" duration="2.8"></sakuga-toast>
+
+  <!-- Componentes Sakuga VFX (MIT): ver assets/vendor/sakuga-vfx/SOURCE.md -->
+  <script src="assets/vendor/sakuga-vfx/button.js"></script>
+  <script src="assets/vendor/sakuga-vfx/tabs.js"></script>
+  <script src="assets/vendor/sakuga-vfx/tooltip.js"></script>
+  <script src="assets/vendor/sakuga-vfx/toast.js"></script>
   <script src="assets/js/icons.js"></script>
   <script src="assets/js/covers.js"></script>
   <script src="assets/js/games.js"></script>

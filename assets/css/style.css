@@ -27,9 +27,51 @@
   --container: 1180px;
 }
 
+/* Cores dos componentes Sakuga VFX, no tom do site (a página vence os padrões deles) */
+:root {
+  --sk-ink: #1b1622;
+  --sk-card: #f7f0e3;
+  --sk-pri: #ffd23f;
+  --sk-pri-ink: #1b1622;
+  --sk-on-pri: #1b1622;
+  --sk-acc: #ff3d7f;
+  --sk-soft: #a77bff;
+  --sk-dim: #6f6679;
+  --sk-track: #3b3346;
+  --sk-sh: 5px 5px 0 #000;
+  --sk-r: 6px;
+  --sk-bw: 3px;
+}
+
+/* Letras dos componentes na fonte pixel do site */
+sakuga-button::part(button) {
+  font-family: var(--f-pixel);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  letter-spacing: .02em;
+}
+sakuga-tabs::part(tab) {
+  font-family: var(--f-body);
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+sakuga-tooltip::part(tip) {
+  font-family: var(--f-body);
+  font-size: 19px;
+  line-height: 1.1;
+}
+sakuga-toast::part(toast) {
+  font-family: var(--f-body);
+  font-size: 20px;
+  font-weight: 400;
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: clip; }
 
 body {
   margin: 0;
@@ -295,25 +337,12 @@ main, .foot { position: relative; z-index: 2; }
   text-shadow: 0 2px 0 rgba(0, 0, 0, .6);
 }
 
+/* Botão Sakuga da abertura: amarelo com sombra preta */
 .cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  min-height: 48px;
-  margin-top: 28px;
-  padding: 14px 20px;
-  font-family: var(--f-pixel);
-  font-size: 12px;
-  text-decoration: none;
-  color: var(--ink);
-  background: var(--yellow);
-  border: 3px solid var(--ink);
-  box-shadow: 6px 6px 0 #000;
-  transition: transform .15s var(--ease-out), box-shadow .15s var(--ease-out);
+  margin-top: 30px;
+  --sk-card: var(--yellow);
+  --sk-btn-sh: 6px 6px 0 #000;
 }
-.cta svg { width: 16px; height: 16px; fill: currentColor; }
-.cta:hover { transform: translate(-2px, -2px); box-shadow: 8px 8px 0 #000; }
-.cta:active { transform: translate(3px, 3px); box-shadow: 2px 2px 0 #000; }
 
 /* ---------- Letreiro de LED ---------- */
 
@@ -369,7 +398,36 @@ main, .foot { position: relative; z-index: 2; }
   background: linear-gradient(90deg, var(--pink), var(--yellow), var(--cyan)) bottom / 100% 6px no-repeat;
   text-shadow: 3px 3px 0 #000;
 }
-.section-head p { margin: 16px 0 0; font-size: 26px; color: #d8cfc0; }
+.section-head__sub {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px 12px;
+  margin: 16px 0 0;
+  font-size: 26px;
+  color: #d8cfc0;
+}
+/* O tooltip reserva 60px acima para o balão: alinhado pela base, fica na linha do texto */
+
+/* Abas de filtro num cartão de papel, para as cores escuras delas lerem bem na parede */
+.filter {
+  display: inline-block;
+  margin-top: 26px;
+  padding: 8px 10px;
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 6px 6px 0 #000;
+  max-width: 100%;
+}
+
+.toast {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  z-index: 40;
+}
 
 .windows {
   display: grid;
@@ -393,7 +451,6 @@ main, .foot { position: relative; z-index: 2; }
   display: flex;
   flex-direction: column;
   height: 100%;
-  overflow: hidden;
   color: var(--ink);
   background: var(--paper);
   border: 3px solid var(--ink);
@@ -420,6 +477,7 @@ main, .foot { position: relative; z-index: 2; }
   font-size: 12px;
   background: var(--accent);
   border-bottom: 3px solid var(--ink);
+  border-radius: 3px 3px 0 0;
 }
 .win__file { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .win__ctrls { display: flex; flex-shrink: 0; gap: 6px; }
@@ -497,36 +555,15 @@ main, .foot { position: relative; z-index: 2; }
   border: 2px solid var(--ink);
 }
 
-.btn {
-  display: inline-flex;
+/* Botão Sakuga de cada janela: a sombra pega a cor da janela */
+.play {
   align-self: flex-start;
-  align-items: center;
-  gap: 10px;
-  min-height: 44px;
   margin-top: auto;
-  padding: 12px 18px;
-  font-family: var(--f-pixel);
-  font-size: 12px;
-  text-decoration: none;
-  color: var(--paper);
-  background: var(--ink);
-  border: 3px solid var(--ink);
-  box-shadow: 4px 4px 0 var(--accent);
-  cursor: pointer;
-  transition: transform .15s var(--ease-out), box-shadow .15s var(--ease-out);
+  --sk-sh: 5px 5px 0 var(--accent);
+  --sk-btn-sh: 5px 5px 0 var(--accent);
+  --sk-alt-sh: 5px 5px 0 var(--accent);
+  --sk-soft: var(--accent);
 }
-.btn svg { width: 14px; height: 14px; fill: var(--accent); }
-.btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--accent); }
-.btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--accent); }
-.btn--off {
-  color: #6f6679;
-  background: transparent;
-  border-style: dashed;
-  border-color: #8a8194;
-  box-shadow: none;
-  cursor: not-allowed;
-}
-.btn--off:hover, .btn--off:active { transform: none; box-shadow: none; }
 
 .win--next .win__frame { background: #e9e1f5; }
 
@@ -618,5 +655,5 @@ main, .foot { position: relative; z-index: 2; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .float, .flicker, .ticker__track { animation: none !important; }
-  .win, .win__frame, .win__screen > svg, .win__screen > img, .btn, .cta { transition: none !important; }
+  .win, .win__frame, .win__screen > svg, .win__screen > img { transition: none !important; }
 }

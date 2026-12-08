@@ -8,10 +8,12 @@
  * accent  cor da janela
  * tilt    inclinação em graus, como quadro pendurado na parede
  * genre   texto do cardápio
+ * cat     aba da vitrine: 'estrategia', 'acao' ou 'novo' (só aparece em Todos)
  */
 window.GAMES = [
   {
     id: 'pianco',
+    cat: 'estrategia',
     file: 'PIANCO.EXE',
     title: 'PIANCÓ: Ferro e Mandacaru',
     blurb: 'Estratégia no sertão em pixel art 3/4: trabalhadores levam mercadorias de casa em casa e a vila cresce.',
@@ -25,6 +27,7 @@ window.GAMES = [
   },
   {
     id: 'cangaco',
+    cat: 'estrategia',
     file: 'CANGACO.EXE',
     title: 'Cangaço Game',
     blurb: 'Campanha de estratégia em fases: primeiro pedra, depois ferro e carvão. Também tem partidas em salas online.',
@@ -38,6 +41,7 @@ window.GAMES = [
   },
   {
     id: 'bomb',
+    cat: 'acao',
     file: 'BOMB_ARENA.EXE',
     title: 'AI Bomb Arena',
     blurb: 'Arena de bombas em que cada personagem tem quatro poderes, e o especial só pode ser usado uma vez por partida.',
@@ -51,6 +55,7 @@ window.GAMES = [
   },
   {
     id: 'poeira',
+    cat: 'acao',
     file: 'POEIRA.EXE',
     title: 'Poeira e Pólvora',
     blurb: 'Ação em low-poly, sem assets externos, com dois níveis. O cooperativo local para dois jogadores está nos planos.',
@@ -64,6 +69,7 @@ window.GAMES = [
   },
   {
     id: 'rts',
+    cat: 'estrategia',
     file: 'REINO_3D.EXE',
     title: 'RTS Medieval 3D',
     blurb: 'Protótipo de estratégia em tempo real ambientado num reino medieval em 3D.',
@@ -77,6 +83,7 @@ window.GAMES = [
   },
   {
     id: 'next',
+    cat: 'novo',
     file: 'NOVO_JOGO.EXE',
     title: 'Próximo jogo',
     blurb: 'Tem jogo novo saindo do forno. Esta janela fica guardada para ele.',

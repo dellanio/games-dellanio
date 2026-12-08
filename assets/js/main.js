@@ -27,7 +27,8 @@
   const n1 = (v) => Math.round(v * 10) / 10;
 
   /* ---------- Vitrine ---------- */
-  const PLAY_ICON = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2h2v2h2v2h2v2h2v0h-2v2H8v2H6v2H4z"/></svg>';
+  // Botões, abas, tooltip e toast são componentes Sakuga VFX (assets/vendor/sakuga-vfx)
+  const esc = (v) => String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
   function renderWindows() {
     const list = $('#windows');
@@ -36,10 +37,10 @@
         ? `<img src="${g.image}" alt="" loading="lazy" width="640" height="360">`
         : (window.COVERS[g.id] || '');
       const action = g.url
-        ? `<a class="btn" href="${g.url}">${PLAY_ICON}Jogar<span class="sr-only"> ${g.title}</span></a>`
-        : `<span class="btn btn--off" aria-disabled="true">Em breve</span>`;
+        ? `<sakuga-button class="play" data-url="${esc(g.url)}">Jogar</sakuga-button>`
+        : `<sakuga-button class="play" variant="secondary" data-soon="${esc(g.title)}">Em breve</sakuga-button>`;
       return `
-        <li class="win${g.placeholder ? ' win--next' : ''}" style="--accent:${g.accent};--tilt:${g.tilt}deg;--i:${i}">
+        <li class="win${g.placeholder ? ' win--next' : ''}" data-cat="${g.cat}" style="--accent:${g.accent};--tilt:${g.tilt}deg;--i:${i}">
           <article class="win__frame" aria-labelledby="g-${g.id}">
             <div class="win__bar">
               <span class="win__file">${g.file}</span>
@@ -66,6 +67,34 @@
   renderWindows();
   renderMenu();
   $('#year').textContent = new Date().getFullYear();
+
+  // Espera a reação do botão aparecer antes de sair da página ou rolar
+  const afterImpact = (fn) => setTimeout(fn, reduceMotion ? 0 : 420);
+  const toast = $('#aviso');
+
+  $('#windows').addEventListener('click', (e) => {
+    const btn = e.target.closest('sakuga-button');
+    if (!btn) return;
+    if (btn.dataset.url) {
+      afterImpact(() => { window.location.href = btn.dataset.url; });
+    } else if (btn.dataset.soon) {
+      toast.show('Tá no forno!'); // cabe em ~12 letras: o toast tem uma linha só
+    }
+  });
+
+  $('#cta').addEventListener('click', () => {
+    afterImpact(() => $('#vitrine').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' }));
+  });
+
+  /* Abas: filtram as janelas por gênero; "Todos" mostra também a janela do próximo jogo */
+  const panel = $('#windows');
+  $('#filtro').addEventListener('change', (e) => {
+    const { value, label } = e.detail;
+    panel.setAttribute('aria-label', value === 'todos' ? 'Todos os jogos' : `Jogos de ${label}`);
+    panel.querySelectorAll('.win').forEach((w) => {
+      w.hidden = value !== 'todos' && w.dataset.cat !== value;
+    });
+  });
 
   /* Janelas entram em cascata quando aparecem na tela */
   const wins = document.querySelectorAll('.win');
