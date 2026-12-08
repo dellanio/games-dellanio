@@ -410,16 +410,22 @@ main, .foot { position: relative; z-index: 2; }
 }
 /* O tooltip reserva 60px acima para o balão: alinhado pela base, fica na linha do texto */
 
-/* Abas de filtro num cartão de papel, para as cores escuras delas lerem bem na parede */
+/* Abas de filtro no tom escuro da parede, com traço de giz e destaque neon */
 .filter {
   display: inline-block;
-  margin-top: 26px;
-  padding: 8px 10px;
-  background: var(--paper);
-  border: 3px solid var(--ink);
-  border-radius: 8px;
-  box-shadow: 6px 6px 0 #000;
   max-width: 100%;
+  margin-top: 26px;
+}
+.filter sakuga-tabs {
+  --sk-card: #221c2b;
+  --sk-ink: var(--chalk);
+  --sk-dim: #b3a9c0;
+  --sk-sh: 5px 5px 0 #000;
+  filter: drop-shadow(5px 5px 0 #000);
+}
+sakuga-tabs::part(indicator) {
+  background: #2f2639;
+  box-shadow: 0 0 0 1px rgba(255, 61, 127, .5), 0 0 14px rgba(255, 61, 127, .45);
 }
 
 .toast {
