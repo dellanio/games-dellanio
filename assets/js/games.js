@@ -4,13 +4,56 @@
  * id      liga o jogo à capa desenhada em covers.js
  * file    nome que aparece na barra da janela
  * url     endereço do jogo; com null o botão vira "Em breve"
- * image   captura de tela (ex.: "assets/img/pianco.png"); substitui a capa desenhada
+ * image   captura de tela (ex.: "assets/img/redwater.webp"); substitui a capa desenhada
  * accent  cor da janela
  * tilt    inclinação em graus, como quadro pendurado na parede
  * genre   texto do cardápio
  * cat     aba da vitrine: 'estrategia', 'acao' ou 'novo' (só aparece em Todos)
  */
 window.GAMES = [
+  {
+    id: 'bomb',
+    cat: 'acao',
+    file: 'AI_BOMB.EXE',
+    title: 'AI-BOMB',
+    blurb: 'Arena de bombas em 3D com oito personagens, cada um com três poderes e um Especial. Tem seis arenas, partidas em equipe e campanha.',
+    tags: ['Arena', '8 personagens', 'Celular'],
+    status: 'No ar',
+    genre: 'Arena e ação',
+    accent: '#8bff5a',
+    tilt: -1.2,
+    url: 'https://aibomb.dellanio.com/',
+    image: 'assets/img/ai-bomb.webp'
+  },
+  {
+    id: 'domino',
+    cat: 'estrategia',
+    file: 'DOMINO_3D.EXE',
+    title: 'Dominó 3D',
+    blurb: 'Dominó mano a mano contra a IA, com peças em 3D. Três modos de jogo e um tema Brasil, com calçada portuguesa e mesa de praça.',
+    tags: ['Three.js', 'Contra a IA', '3 modos'],
+    status: 'No ar',
+    genre: 'Mesa e estratégia',
+    accent: '#2de2ff',
+    tilt: 1.1,
+    // Mesma cópia que o fliperama do boteco (dellanio.com) abre
+    url: 'https://dellanio.com/arcade/dellgames/domino-3d/',
+    image: 'assets/img/domino-3d.webp'
+  },
+  {
+    id: 'redwater',
+    cat: 'acao',
+    file: 'REDWATER.EXE',
+    title: 'RedWater',
+    blurb: 'Tiroteio de faroeste em rolagem lateral: atravesse a cidade, lute em cima do trem e derrube o Capitão Voss e o Touro de Ferro.',
+    tags: ['Faroeste', 'Arcade', 'Em inglês'],
+    status: 'No ar',
+    genre: 'Faroeste arcade',
+    accent: '#ff8a3d',
+    tilt: -0.7,
+    url: 'redwater/',
+    image: 'assets/img/redwater.webp'
+  },
   {
     id: 'pianco',
     cat: 'estrategia',
@@ -36,20 +79,6 @@ window.GAMES = [
     genre: 'Estratégia em campanha',
     accent: '#ff3d7f',
     tilt: 1.1,
-    url: null,
-    image: null
-  },
-  {
-    id: 'bomb',
-    cat: 'acao',
-    file: 'BOMB_ARENA.EXE',
-    title: 'AI Bomb Arena',
-    blurb: 'Arena de bombas em que cada personagem tem quatro poderes, e o especial só pode ser usado uma vez por partida.',
-    tags: ['Arena', '4 poderes', 'Celular'],
-    status: 'Em design',
-    genre: 'Arena e ação',
-    accent: '#8bff5a',
-    tilt: -0.6,
     url: null,
     image: null
   },

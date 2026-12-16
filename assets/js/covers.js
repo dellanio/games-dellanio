@@ -47,23 +47,6 @@
       '<rect x="74" y="150" width="20" height="20" fill="#1e1b22"/><rect x="78" y="155" width="4" height="4" fill="#4b4552"/><rect x="85" y="162" width="4" height="4" fill="#4b4552"/>' +
       '</g></svg>',
 
-    bomb:
-      open('shape-rendering="crispEdges"') +
-      '<defs><pattern id="ba-chk" width="32" height="32" patternUnits="userSpaceOnUse"><rect width="32" height="32" fill="#1f6b3a"/><rect width="16" height="16" fill="#23793f"/><rect x="16" y="16" width="16" height="16" fill="#23793f"/></pattern></defs>' +
-      '<rect width="320" height="180" fill="url(#ba-chk)"/>' +
-      '<g fill="#5d6470"><rect x="48" y="36" width="26" height="26"/><rect x="118" y="36" width="26" height="26"/><rect x="246" y="36" width="26" height="26"/><rect x="48" y="118" width="26" height="26"/><rect x="246" y="118" width="26" height="26"/></g>' +
-      '<g fill="#8a93a0"><rect x="48" y="36" width="26" height="5"/><rect x="118" y="36" width="26" height="5"/><rect x="246" y="36" width="26" height="5"/><rect x="48" y="118" width="26" height="5"/><rect x="246" y="118" width="26" height="5"/></g>' +
-      '<g fill="#a0522d"><rect x="190" y="36" width="26" height="26"/><rect x="12" y="78" width="26" height="26"/><rect x="190" y="118" width="26" height="26"/></g>' +
-      '<g fill="#7a3d20"><rect x="190" y="48" width="26" height="2"/><rect x="202" y="36" width="2" height="12"/><rect x="12" y="90" width="26" height="2"/><rect x="190" y="130" width="26" height="2"/></g>' +
-      '<g><rect x="92" y="80" width="140" height="22" fill="#ff8a3d"/><rect x="151" y="20" width="22" height="142" fill="#ff8a3d"/>' +
-      '<rect x="98" y="86" width="128" height="10" fill="#ffe066"/><rect x="157" y="26" width="10" height="130" fill="#ffe066"/>' +
-      '<rect x="150" y="79" width="24" height="24" fill="#fff8d6"/></g>' +
-      '<circle cx="226" cy="150" r="13" fill="#141218" shape-rendering="geometricPrecision"/><rect x="220" y="143" width="5" height="4" fill="#5a5560"/>' +
-      '<rect x="232" y="132" width="4" height="6" fill="#c9a26b"/><rect x="234" y="126" width="6" height="6" fill="#ffd23f"/>' +
-      '<g shape-rendering="geometricPrecision"><circle cx="24" cy="24" r="10" fill="#ff3d7f"/><circle cx="296" cy="24" r="10" fill="#2de2ff"/><circle cx="24" cy="156" r="10" fill="#ffd23f"/><circle cx="296" cy="156" r="10" fill="#a77bff"/></g>' +
-      '<g fill="#fff"><rect x="19" y="20" width="3" height="5"/><rect x="26" y="20" width="3" height="5"/><rect x="291" y="20" width="3" height="5"/><rect x="298" y="20" width="3" height="5"/><rect x="19" y="152" width="3" height="5"/><rect x="26" y="152" width="3" height="5"/><rect x="291" y="152" width="3" height="5"/><rect x="298" y="152" width="3" height="5"/></g>' +
-      '</svg>',
-
     poeira:
       open() +
       '<defs><linearGradient id="pp-sky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3fb6c4"/><stop offset="1" stop-color="#ffd7a1"/></linearGradient></defs>' +

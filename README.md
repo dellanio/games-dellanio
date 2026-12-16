@@ -23,6 +23,14 @@ e abra http://localhost:5317.
 - `assets/js/main.js`: montagem da parede, parallax, vitrine, filtro e avisos.
 - `assets/css/style.css`: o visual.
 
+## Jogos publicados
+
+- **AI-BOMB**: site próprio, https://aibomb.dellanio.com.
+- **Dominó 3D**: a cópia que o dellanio.com já hospeda para o fliperama do boteco
+  (https://dellanio.com/arcade/dellgames/domino-3d/). Para atualizar, veja `scripts/import-domino.mjs` naquele projeto.
+- **RedWater**: hospedado aqui, em `redwater/` (https://games.dellanio.com/redwater/). Para atualizar, gere o
+  build no projeto do jogo, rode `scripts/importar-redwater.sh` e publique. Abre em WebGL; `?webgpu` liga o WebGPU.
+
 ## Créditos
 
 Botões, abas, tooltip e aviso são componentes do [Sakuga VFX](https://github.com/finktheartist/sakuga-vfx),
