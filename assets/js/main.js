@@ -38,7 +38,7 @@
     const list = $('#windows');
     list.innerHTML = window.GAMES.map((g, i) => {
       const screen = g.image
-        ? `<img src="${g.image}" alt="" loading="lazy" width="640" height="360">`
+        ? `<img src="${g.image}${VERSION ? `?v=${VERSION}` : ''}" alt="" loading="lazy" width="640" height="360">`
         : (window.COVERS[g.id] || '');
       const action = g.url
         ? `<sakuga-button class="play" data-url="${esc(g.url)}">Jogar</sakuga-button>`
