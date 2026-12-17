@@ -30,6 +30,9 @@ e abra http://localhost:5317.
   (https://dellanio.com/arcade/dellgames/domino-3d/). Para atualizar, veja `scripts/import-domino.mjs` naquele projeto.
 - **RedWater**: hospedado aqui, em `redwater/` (https://games.dellanio.com/redwater/). Para atualizar, gere o
   build no projeto do jogo, rode `scripts/importar-redwater.sh` e publique. Abre em WebGL; `?webgpu` liga o WebGPU.
+- **Last Chance: Earth**: hospedado aqui, em `last-chance-earth/` (https://games.dellanio.com/last-chance-earth/).
+  Para atualizar, rode `node build.mjs` no projeto `last-chance-earth` e copie `dist/` para `last-chance-earth/`.
+  Os efeitos sonoros usam o plano gratuito da ElevenLabs (uso não comercial com atribuição).
 
 ## Créditos
 

@@ -55,6 +55,20 @@ window.GAMES = [
     image: 'assets/img/redwater.webp'
   },
   {
+    id: 'last-chance-earth',
+    cat: 'acao',
+    file: 'LAST_CHANCE.EXE',
+    title: 'Last Chance: Earth',
+    blurb: 'Ação de sobrevivência em 3D: a campanha Travessia tem cinco ruas, mira e disparo automáticos, entregas de drone e loja entre as ruas.',
+    tags: ['3D', 'Ação', 'WebGL'],
+    status: 'No ar',
+    genre: 'Ação e sobrevivência',
+    accent: '#86ead3',
+    tilt: 0.9,
+    url: 'last-chance-earth/',
+    image: 'assets/img/last-chance-earth.webp'
+  },
+  {
     id: 'pianco',
     cat: 'estrategia',
     file: 'PIANCO.EXE',

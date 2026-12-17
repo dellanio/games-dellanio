@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Last Chance: Earth</title>
+<meta name="description" content="Last Chance: Earth • Protótipo local. Efeitos sonoros gerados com ElevenLabs (elevenlabs.io).">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<style>
+body{margin:0;overflow:hidden;background:#111111}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#briefing{
+  --gold:#ffcb82;--water:#86ead3;--line:#a2c2d338;--steel:#b8c9d7;
+  font:500 clamp(16px,min(1.85vw,2.8vh),23px)/1.32 Bahnschrift,"Segoe UI",sans-serif;
+  color:#f4f8fc;background:linear-gradient(118deg,#192836fa,#0d1721fc 58%,#101e29fa);
+  box-sizing:border-box;width:49em;max-width:94vw;max-height:94vh;max-height:94dvh;
+  padding:0;border:1px solid #7ca0b275;box-shadow:0 1.3em 6em #000c;
+  scrollbar-color:#64869a #10202c;scrollbar-width:thin;overscroll-behavior:contain;
+}
+#briefing::backdrop{background:radial-gradient(ellipse,#040b1254,#010609a8)}
+#briefing[open]{display:flex;flex-direction:column;animation:transmit .22s ease-out}
+@keyframes transmit{from{opacity:0;transform:translateY(.5em)}}
+@media(prefers-reduced-motion:reduce){#briefing[open]{animation:none}}
+#briefing header,#briefing footer,#briefing .orders{padding-inline:1.85em;flex:none}
+#briefing header{padding-block:1.3em .94em;position:relative;background:linear-gradient(90deg,#34516636,transparent)}
+#briefing header:before{content:"";position:absolute;top:0;left:0;width:24%;height:3px;background:var(--gold)}
+#briefing .eyebrow,#briefing h2,#briefing kbd,#briefing figcaption{
+  font:700 .72em/1.3 Consolas,monospace;text-transform:uppercase;letter-spacing:.09em;
+}
+#briefing .eyebrow{display:flex;align-items:center;color:var(--gold)}
+#briefing .eyebrow:before{content:"";height:.85em;width:1.78em;transform:skew(-23deg);margin:0 .7em 0 .15em;background:repeating-linear-gradient(90deg,currentColor 0 .34em,transparent .34em .63em)}
+#briefing .paused{color:var(--steel);display:flex;align-items:center;gap:.58em;margin-left:auto}
+#briefing .paused:before{content:"";width:.21em;height:.75em;border-inline:.23em solid}
+#briefing h1{margin:.19em 0 0;font-size:2.14em;letter-spacing:.015em;text-transform:uppercase;line-height:1.07}
+#briefing .orders{display:grid;grid-template-columns:1fr 15.1em;gap:1.56em;margin:0;padding-block:1.2em;border-block:1px solid var(--line)}
+#briefing h2{margin:0;font-size:.76em;color:var(--gold)}
+#briefing ol{margin:.72em 0 0;list-style:none;padding:0;counter-reset:route;display:grid;gap:.62em}
+#briefing li{counter-increment:route;display:flex;gap:.76em;align-items:center;position:relative}
+#briefing li:before{content:counter(route,decimal-leading-zero);flex:none;width:1.96em;text-align:center;font:bold .74em/1.86 Consolas,monospace;border:1px solid #ffce833f;background:#ffc05c0b;color:var(--gold)}
+#briefing li:first-child:before{background:var(--gold);color:#151c22}
+#briefing li+li:after{content:"";position:absolute;left:.76em;bottom:calc(50% + .74em);height:.63em;width:1px;background:#f3c48155}
+#briefing .extra{margin:1em 0 0;padding-top:.9em;border-top:1px solid var(--line)}
+#briefing .extra h2{color:var(--water);display:flex;align-items:center;gap:.55em}
+#briefing .extra h2:before{content:"";width:.52em;height:.52em;border:2px solid;transform:rotate(45deg)}
+#briefing p{font-size:.92em;line-height:1.4;margin:.38em 0 0;color:#d5e3ec;text-wrap:pretty}
+#briefing figure{margin:0;align-self:center}
+#briefing svg{display:block;width:100%;background:#0b1721;border:1px solid #74a9c064;box-sizing:border-box}
+#briefing figcaption{display:flex;align-items:center;justify-content:center;gap:.52em;color:var(--steel);margin-top:.8em;letter-spacing:.045em;font-size:.67em}
+#briefing figcaption:before{content:"";width:.76em;height:.76em;border-radius:100%;background:white;box-shadow:0 0 0 3px #cfdfff29}
+#briefing .target{margin-left:1.4em;display:flex;align-items:center;gap:.55em;color:var(--gold)}
+#briefing .target:before{content:"";width:.76em;height:.76em;transform:rotate(45deg);background:currentColor}
+#briefing footer{display:flex;align-items:center;gap:1em;justify-content:space-between;padding-block:1.05em;background:#08111b80}
+#briefing .tip{display:flex;align-items:center;gap:.8em;color:var(--steel);font-size:.88em}
+#briefing kbd{display:inline-block;text-align:center;box-sizing:border-box;min-width:2.05em;flex:none;padding:.3em .46em;font-size:.84em;border:1px solid #96b3c371;color:#ecf6ff;background:#213240}
+#briefing button{font:700 .94em Bahnschrift,"Segoe UI",sans-serif;display:flex;align-items:center;justify-content:center;gap:1em;text-transform:uppercase;color:#1b1b1a;background:linear-gradient(110deg,#ffd994,#ffad58);border:0;min-height:46px;padding:.85em 1.05em;min-width:16.06em;flex:none;cursor:pointer;clip-path:polygon(0 0,100% 0,100% calc(100% - .6em),calc(100% - .6em) 100%,0 100%)}
+#briefing button kbd{color:#ffda9f;background:#302619;border:none;font-size:.77em}
+#briefing button:after{content:"";width:1.12em;height:1em;transform:skew(-11deg);background:currentColor;clip-path:polygon(0 0,29% 0,58% 50%,29% 100%,0 100%,29% 50%,0 0,44% 0,73% 0,100% 50%,73% 100%,44% 100%,73% 50%,44% 0)}
+#briefing button:hover{filter:brightness(1.13)}
+#briefing button:focus-visible{outline:2px solid #fff7dd;outline-offset:-4px}
+#briefing button:active{filter:brightness(.9)}
+@media(max-width:810px),(max-height:530px){
+  #briefing{font-size:16px;width:45em}
+  #briefing header,#briefing footer,#briefing .orders{padding:.8em 1.1em}
+  #briefing .orders{grid-template-columns:1fr 13.5em;gap:1em}
+  #briefing h1{font-size:1.72em}
+  #briefing ol{gap:.45em}
+  #briefing .extra{margin-top:.75em;padding-top:.65em}
+}
+@media(max-width:710px),(max-height:430px){
+  #briefing{width:34em}
+  #briefing .orders{display:block}
+  #briefing figure{display:none}
+  #briefing .paused{font-size:0}
+  #briefing .paused:before{font-size:12px}
+  #briefing li+li:after{display:none}
+  #briefing footer{align-items:stretch;flex-direction:column;gap:.72em}
+  #briefing button{min-width:0}
+  #briefing .eyebrow,#briefing h2{letter-spacing:.045em}
+}
+@media(max-height:430px) and (min-width:630px){
+  #briefing{width:48em;font-size:15px}
+  #briefing header{display:flex;align-items:center;justify-content:space-between;gap:.5em}
+  #briefing h1{font-size:1.3em;margin:0}
+  #briefing #phase-goals{display:grid;grid-template-columns:1.35fr 1fr;gap:1em;align-items:start}
+  #briefing .paused{display:none}
+  #briefing .extra{border:0;margin:0;padding:0}
+  #briefing ol{margin-top:.36em;gap:.24em}
+  #briefing footer{flex-direction:row;align-items:center}
+}
+</style>
+</head><body>
+<canvas id="world"></canvas><canvas id="overlay"></canvas>
+<dialog id="briefing" aria-labelledby="phase-name" aria-describedby="phase-goals">
+  <header>
+    <div class="eyebrow"><span id="phase-number"></span><span class="paused">Jogo pausado</span></div>
+    <h1 id="phase-name"></h1>
+  </header>
+  <div class="orders">
+    <div id="phase-goals">
+      <div><h2>Objetivos principais</h2><ol></ol></div>
+      <section class="extra"><h2></h2><p></p></section>
+    </div>
+    <figure aria-label="Mapa do primeiro objetivo">
+      <svg viewBox="-48 -48 96 96" aria-hidden="true"></svg>
+      <figcaption>Você <span class="target"></span></figcaption>
+    </figure>
+  </div>
+  <footer>
+    <div class="tip"><kbd></kbd><span></span></div>
+    <button type="button" autofocus><kbd>Enter</kbd><span></span></button>
+  </footer>
+</dialog>
+<script type="module" src="./arena.js"></script></body></html>
