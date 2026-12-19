@@ -1,0 +1,190 @@
+{
+  "generatedAt": "2026-12-19T03:13:05.853Z",
+  "source": "Meshy image-to-3d + rigging + animate",
+  "enemies": {
+    "iron_wraith": {
+      "status": "rigado",
+      "file": "assets/models/enemies/iron_wraith.glb",
+      "valid": true,
+      "sizeMB": 1.26,
+      "triangles": 10000,
+      "pbr": true,
+      "hasSkeleton": true,
+      "animations": [
+        "Armature|clip0|baselayer"
+      ],
+      "externalAnimations": [
+        {
+          "file": "assets/models/enemies/anims/iron_wraith_death.glb",
+          "sizeMB": 0.12,
+          "clips": [
+            "Death"
+          ]
+        },
+        {
+          "file": "assets/models/enemies/anims/iron_wraith_hit.glb",
+          "sizeMB": 0.1,
+          "clips": [
+            "Hit"
+          ]
+        },
+        {
+          "file": "assets/models/enemies/anims/iron_wraith_idle.glb",
+          "sizeMB": 0.13,
+          "clips": [
+            "Idle"
+          ]
+        },
+        {
+          "file": "assets/models/enemies/anims/iron_wraith_run.glb",
+          "sizeMB": 0.04,
+          "clips": [
+            "Run"
+          ]
+        },
+        {
+          "file": "assets/models/enemies/anims/iron_wraith_shoot.glb",
+          "sizeMB": 0.21,
+          "clips": [
+            "Shoot"
+          ]
+        },
+        {
+          "file": "assets/models/enemies/anims/iron_wraith_walk.glb",
+          "sizeMB": 0.06,
+          "clips": [
+            "Walk"
+          ]
+        }
+      ],
+      "bones": {
+        "head": "Head",
+        "rightHand": "RightHand",
+        "leftHand": "LeftHand",
+        "chest": "Spine",
+        "hips": "Hips",
+        "all": [
+          "Hips",
+          "Spine02",
+          "Spine01",
+          "Spine",
+          "neck",
+          "Head",
+          "head_end",
+          "headfront",
+          "LeftShoulder",
+          "LeftArm",
+          "LeftForeArm",
+          "LeftHand",
+          "RightShoulder",
+          "RightArm",
+          "RightForeArm",
+          "RightHand",
+          "LeftUpLeg",
+          "LeftLeg",
+          "LeftFoot",
+          "LeftToeBase",
+          "RightUpLeg",
+          "RightLeg",
+          "RightFoot",
+          "RightToeBase"
+        ]
+      },
+      "nativeHeight": 1.8,
+      "originAtFeet": true,
+      "targetHeightMeters": 1.8
+    },
+    "cowboy": {
+      "status": "rigado",
+      "file": "assets/models/enemies/cowboy.glb",
+      "valid": true,
+      "sizeMB": 1.21,
+      "triangles": 9999,
+      "pbr": true,
+      "hasSkeleton": true,
+      "animations": [
+        "Armature|clip0|baselayer"
+      ],
+      "externalAnimations": [
+        {
+          "file": "assets/models/enemies/anims/cowboy_death.glb",
+          "sizeMB": 0.12,
+          "clips": [
+            "Death"
+          ]
+        },
+        {
+          "file": "assets/models/enemies/anims/cowboy_hit.glb",
+          "sizeMB": 0.1,
+          "clips": [
+            "Hit"
+          ]
+        },
+        {
+          "file": "assets/models/enemies/anims/cowboy_idle.glb",
+          "sizeMB": 0.13,
+          "clips": [
+            "Idle"
+          ]
+        },
+        {
+          "file": "assets/models/enemies/anims/cowboy_run.glb",
+          "sizeMB": 0.04,
+          "clips": [
+            "Run"
+          ]
+        },
+        {
+          "file": "assets/models/enemies/anims/cowboy_shoot.glb",
+          "sizeMB": 0.21,
+          "clips": [
+            "Shoot"
+          ]
+        },
+        {
+          "file": "assets/models/enemies/anims/cowboy_walk.glb",
+          "sizeMB": 0.05,
+          "clips": [
+            "Walk"
+          ]
+        }
+      ],
+      "bones": {
+        "head": "Head",
+        "rightHand": "RightHand",
+        "leftHand": "LeftHand",
+        "chest": "Spine",
+        "hips": "Hips",
+        "all": [
+          "Hips",
+          "Spine02",
+          "Spine01",
+          "Spine",
+          "neck",
+          "Head",
+          "head_end",
+          "headfront",
+          "LeftShoulder",
+          "LeftArm",
+          "LeftForeArm",
+          "LeftHand",
+          "RightShoulder",
+          "RightArm",
+          "RightForeArm",
+          "RightHand",
+          "LeftUpLeg",
+          "LeftLeg",
+          "LeftFoot",
+          "LeftToeBase",
+          "RightUpLeg",
+          "RightLeg",
+          "RightFoot",
+          "RightToeBase"
+        ]
+      },
+      "nativeHeight": 1.8,
+      "originAtFeet": true,
+      "targetHeightMeters": 1.8
+    }
+  }
+}

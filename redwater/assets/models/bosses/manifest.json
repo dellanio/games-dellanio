@@ -1,0 +1,374 @@
+{
+  "generatedAt": "2026-12-19T03:13:05.737Z",
+  "source": "Meshy image-to-3d + rigging + animate",
+  "bosses": {
+    "velvet": {
+      "status": "rigado",
+      "file": "assets/models/bosses/velvet.glb",
+      "valid": true,
+      "sizeMB": 2.16,
+      "triangles": 22000,
+      "pbr": true,
+      "hasSkeleton": true,
+      "animations": [
+        "Armature|clip0|baselayer"
+      ],
+      "externalAnimations": [
+        {
+          "file": "assets/models/bosses/anims/velvet_death.glb",
+          "sizeMB": 0.12,
+          "clips": [
+            "Death"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/velvet_hit.glb",
+          "sizeMB": 0.1,
+          "clips": [
+            "Hit"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/velvet_idle.glb",
+          "sizeMB": 0.13,
+          "clips": [
+            "Idle"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/velvet_run.glb",
+          "sizeMB": 0.04,
+          "clips": [
+            "Run"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/velvet_shoot.glb",
+          "sizeMB": 0.21,
+          "clips": [
+            "Shoot"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/velvet_walk.glb",
+          "sizeMB": 0.05,
+          "clips": [
+            "Walk"
+          ]
+        }
+      ],
+      "bones": {
+        "head": "Head",
+        "rightHand": "RightHand",
+        "leftHand": "LeftHand",
+        "chest": "Spine",
+        "hips": "Hips",
+        "all": [
+          "Hips",
+          "Spine02",
+          "Spine01",
+          "Spine",
+          "neck",
+          "Head",
+          "head_end",
+          "headfront",
+          "LeftShoulder",
+          "LeftArm",
+          "LeftForeArm",
+          "LeftHand",
+          "RightShoulder",
+          "RightArm",
+          "RightForeArm",
+          "RightHand",
+          "LeftUpLeg",
+          "LeftLeg",
+          "LeftFoot",
+          "LeftToeBase",
+          "RightUpLeg",
+          "RightLeg",
+          "RightFoot",
+          "RightToeBase"
+        ]
+      },
+      "nativeHeight": 1.74,
+      "originAtFeet": true,
+      "targetHeightMeters": 1.74
+    },
+    "boone": {
+      "status": "rigado",
+      "file": "assets/models/bosses/boone.glb",
+      "valid": true,
+      "sizeMB": 2.15,
+      "triangles": 22000,
+      "pbr": true,
+      "hasSkeleton": true,
+      "animations": [
+        "Armature|clip0|baselayer"
+      ],
+      "externalAnimations": [
+        {
+          "file": "assets/models/bosses/anims/boone_death.glb",
+          "sizeMB": 0.12,
+          "clips": [
+            "Death"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/boone_hit.glb",
+          "sizeMB": 0.1,
+          "clips": [
+            "Hit"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/boone_idle.glb",
+          "sizeMB": 0.13,
+          "clips": [
+            "Idle"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/boone_run.glb",
+          "sizeMB": 0.04,
+          "clips": [
+            "Run"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/boone_shoot.glb",
+          "sizeMB": 0.21,
+          "clips": [
+            "Shoot"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/boone_walk.glb",
+          "sizeMB": 0.05,
+          "clips": [
+            "Walk"
+          ]
+        }
+      ],
+      "bones": {
+        "head": "Head",
+        "rightHand": "RightHand",
+        "leftHand": "LeftHand",
+        "chest": "Spine",
+        "hips": "Hips",
+        "all": [
+          "Hips",
+          "Spine02",
+          "Spine01",
+          "Spine",
+          "neck",
+          "Head",
+          "head_end",
+          "headfront",
+          "LeftShoulder",
+          "LeftArm",
+          "LeftForeArm",
+          "LeftHand",
+          "RightShoulder",
+          "RightArm",
+          "RightForeArm",
+          "RightHand",
+          "LeftUpLeg",
+          "LeftLeg",
+          "LeftFoot",
+          "LeftToeBase",
+          "RightUpLeg",
+          "RightLeg",
+          "RightFoot",
+          "RightToeBase"
+        ]
+      },
+      "nativeHeight": 1.88,
+      "originAtFeet": true,
+      "targetHeightMeters": 1.88
+    },
+    "silas": {
+      "status": "rigado",
+      "file": "assets/models/bosses/silas.glb",
+      "valid": true,
+      "sizeMB": 2.26,
+      "triangles": 22000,
+      "pbr": true,
+      "hasSkeleton": true,
+      "animations": [
+        "Armature|clip0|baselayer"
+      ],
+      "externalAnimations": [
+        {
+          "file": "assets/models/bosses/anims/silas_death.glb",
+          "sizeMB": 0.12,
+          "clips": [
+            "Death"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/silas_hit.glb",
+          "sizeMB": 0.11,
+          "clips": [
+            "Hit"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/silas_idle.glb",
+          "sizeMB": 0.13,
+          "clips": [
+            "Idle"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/silas_run.glb",
+          "sizeMB": 0.05,
+          "clips": [
+            "Run"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/silas_shoot.glb",
+          "sizeMB": 0.21,
+          "clips": [
+            "Shoot"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/silas_walk.glb",
+          "sizeMB": 0.06,
+          "clips": [
+            "Walk"
+          ]
+        }
+      ],
+      "bones": {
+        "head": "Head",
+        "rightHand": "RightHand",
+        "leftHand": "LeftHand",
+        "chest": "Spine",
+        "hips": "Hips",
+        "all": [
+          "Hips",
+          "Spine02",
+          "Spine01",
+          "Spine",
+          "neck",
+          "Head",
+          "head_end",
+          "headfront",
+          "LeftShoulder",
+          "LeftArm",
+          "LeftForeArm",
+          "LeftHand",
+          "RightShoulder",
+          "RightArm",
+          "RightForeArm",
+          "RightHand",
+          "LeftUpLeg",
+          "LeftLeg",
+          "LeftFoot",
+          "LeftToeBase",
+          "RightUpLeg",
+          "RightLeg",
+          "RightFoot",
+          "RightToeBase"
+        ]
+      },
+      "nativeHeight": 1.92,
+      "originAtFeet": true,
+      "targetHeightMeters": 1.92
+    },
+    "gideon": {
+      "status": "rigado",
+      "file": "assets/models/bosses/gideon.glb",
+      "valid": true,
+      "sizeMB": 2.29,
+      "triangles": 22000,
+      "pbr": true,
+      "hasSkeleton": true,
+      "animations": [
+        "Armature|clip0|baselayer"
+      ],
+      "externalAnimations": [
+        {
+          "file": "assets/models/bosses/anims/gideon_death.glb",
+          "sizeMB": 0.12,
+          "clips": [
+            "Death"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/gideon_hit.glb",
+          "sizeMB": 0.1,
+          "clips": [
+            "Hit"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/gideon_idle.glb",
+          "sizeMB": 0.13,
+          "clips": [
+            "Idle"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/gideon_run.glb",
+          "sizeMB": 0.04,
+          "clips": [
+            "Run"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/gideon_shoot.glb",
+          "sizeMB": 0.21,
+          "clips": [
+            "Shoot"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/gideon_walk.glb",
+          "sizeMB": 0.05,
+          "clips": [
+            "Walk"
+          ]
+        }
+      ],
+      "bones": {
+        "head": "Head",
+        "rightHand": "RightHand",
+        "leftHand": "LeftHand",
+        "chest": "Spine",
+        "hips": "Hips",
+        "all": [
+          "Hips",
+          "Spine02",
+          "Spine01",
+          "Spine",
+          "neck",
+          "Head",
+          "head_end",
+          "headfront",
+          "LeftShoulder",
+          "LeftArm",
+          "LeftForeArm",
+          "LeftHand",
+          "RightShoulder",
+          "RightArm",
+          "RightForeArm",
+          "RightHand",
+          "LeftUpLeg",
+          "LeftLeg",
+          "LeftFoot",
+          "LeftToeBase",
+          "RightUpLeg",
+          "RightLeg",
+          "RightFoot",
+          "RightToeBase"
+        ]
+      },
+      "nativeHeight": 1.86,
+      "originAtFeet": true,
+      "targetHeightMeters": 1.86
+    }
+  }
+}

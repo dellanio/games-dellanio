@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "basePath": "assets/audio/voices/",
+  "voices": {
+    "stage_01_intro": {
+      "filename": "stage_01_intro.mp3",
+      "fallback": "stage_01_intro.ogg",
+      "present": false
+    },
+    "stage_02_intro": {
+      "filename": "stage_02_intro.mp3",
+      "fallback": "stage_02_intro.ogg",
+      "present": false
+    },
+    "stage_03_intro": {
+      "filename": "stage_03_intro.mp3",
+      "fallback": "stage_03_intro.ogg",
+      "present": false
+    },
+    "stage_04_intro": {
+      "filename": "stage_04_intro.mp3",
+      "fallback": "stage_04_intro.ogg",
+      "present": false
+    },
+    "stage_05_intro": {
+      "filename": "stage_05_intro.mp3",
+      "fallback": "stage_05_intro.ogg",
+      "present": false
+    },
+    "stage_06_intro": {
+      "filename": "stage_06_intro.mp3",
+      "fallback": "stage_06_intro.ogg",
+      "present": false
+    },
+    "stage_07_intro": {
+      "filename": "stage_07_intro.mp3",
+      "fallback": "stage_07_intro.ogg",
+      "present": false
+    },
+    "stage_08_intro": {
+      "filename": "stage_08_intro.mp3",
+      "fallback": "stage_08_intro.ogg",
+      "present": false
+    },
+    "stage_09_intro": {
+      "filename": "stage_09_intro.mp3",
+      "fallback": "stage_09_intro.ogg",
+      "present": false
+    },
+    "stage_10_intro": {
+      "filename": "stage_10_intro.mp3",
+      "fallback": "stage_10_intro.ogg",
+      "present": false
+    },
+    "hero_gunslinger_highnoon_01": {
+      "filename": "hero_gunslinger_highnoon_01.mp3",
+      "fallback": "hero_gunslinger_highnoon_01.ogg",
+      "present": false
+    },
+    "hero_gunslinger_coin_01": {
+      "filename": "hero_gunslinger_coin_01.mp3",
+      "fallback": "hero_gunslinger_coin_01.ogg",
+      "present": false
+    },
+    "hero_gunslinger_clear_01": {
+      "filename": "hero_gunslinger_clear_01.mp3",
+      "fallback": "hero_gunslinger_clear_01.ogg",
+      "present": false
+    },
+    "hero_bountyhunter_highnoon_01": {
+      "filename": "hero_bountyhunter_highnoon_01.mp3",
+      "fallback": "hero_bountyhunter_highnoon_01.ogg",
+      "present": false
+    },
+    "hero_bountyhunter_coin_01": {
+      "filename": "hero_bountyhunter_coin_01.mp3",
+      "fallback": "hero_bountyhunter_coin_01.ogg",
+      "present": false
+    },
+    "hero_bountyhunter_clear_01": {
+      "filename": "hero_bountyhunter_clear_01.mp3",
+      "fallback": "hero_bountyhunter_clear_01.ogg",
+      "present": false
+    },
+    "hero_marshal_highnoon_01": {
+      "filename": "hero_marshal_highnoon_01.mp3",
+      "fallback": "hero_marshal_highnoon_01.ogg",
+      "present": false
+    },
+    "hero_marshal_coin_01": {
+      "filename": "hero_marshal_coin_01.mp3",
+      "fallback": "hero_marshal_coin_01.ogg",
+      "present": false
+    },
+    "hero_marshal_clear_01": {
+      "filename": "hero_marshal_clear_01.mp3",
+      "fallback": "hero_marshal_clear_01.ogg",
+      "present": false
+    },
+    "boss_velvet_intro_01": {
+      "filename": "boss_velvet_intro_01.mp3",
+      "fallback": "boss_velvet_intro_01.ogg",
+      "present": false
+    },
+    "boss_boone_intro_01": {
+      "filename": "boss_boone_intro_01.mp3",
+      "fallback": "boss_boone_intro_01.ogg",
+      "present": false
+    },
+    "boss_graves_intro_01": {
+      "filename": "boss_graves_intro_01.mp3",
+      "fallback": "boss_graves_intro_01.ogg",
+      "present": false
+    },
+    "boss_gideon_intro_01": {
+      "filename": "boss_gideon_intro_01.mp3",
+      "fallback": "boss_gideon_intro_01.ogg",
+      "present": false
+    },
+    "boss_velvet_phase2_01": {
+      "filename": "boss_velvet_phase2_01.mp3",
+      "fallback": "boss_velvet_phase2_01.ogg",
+      "present": false
+    },
+    "boss_velvet_defeat_01": {
+      "filename": "boss_velvet_defeat_01.mp3",
+      "fallback": "boss_velvet_defeat_01.ogg",
+      "present": false
+    },
+    "boss_boone_phase2_01": {
+      "filename": "boss_boone_phase2_01.mp3",
+      "fallback": "boss_boone_phase2_01.ogg",
+      "present": false
+    },
+    "boss_boone_defeat_01": {
+      "filename": "boss_boone_defeat_01.mp3",
+      "fallback": "boss_boone_defeat_01.ogg",
+      "present": false
+    },
+    "boss_graves_phase2_01": {
+      "filename": "boss_graves_phase2_01.mp3",
+      "fallback": "boss_graves_phase2_01.ogg",
+      "present": false
+    },
+    "boss_graves_defeat_01": {
+      "filename": "boss_graves_defeat_01.mp3",
+      "fallback": "boss_graves_defeat_01.ogg",
+      "present": false
+    },
+    "boss_gideon_phase2_01": {
+      "filename": "boss_gideon_phase2_01.mp3",
+      "fallback": "boss_gideon_phase2_01.ogg",
+      "present": false
+    },
+    "boss_gideon_defeat_01": {
+      "filename": "boss_gideon_defeat_01.mp3",
+      "fallback": "boss_gideon_defeat_01.ogg",
+      "present": false
+    }
+  }
+}
