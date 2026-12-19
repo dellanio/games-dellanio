@@ -1,0 +1,5 @@
+{
+  "hero": {"id":"hero","name":"The Drifter","voice":"Adult man, low warm baritone, restrained dust-bowl drawl","line":"Keep your eyes on the horizon."},
+  "josie": {"id":"josie","name":"Elena Vance","voice":"Adult woman, bright grounded mezzo, quick frontier cadence","line":"I never miss the second shot."},
+  "boone": {"id":"boone","name":"Marshal Cole","voice":"Adult Black man, deep resonant baritone, calm Southern frontier accent","line":"Justice rides with a steady hand."}
+}
