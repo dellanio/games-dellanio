@@ -1,0 +1,1056 @@
+{
+  "version": 1,
+  "clips": {
+    "armor-hit": {
+      "stages": [
+        1,
+        4,
+        5,
+        8,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.27,
+      "cooldown_ms": 80,
+      "duration_seconds": 0.6,
+      "loop": false
+    },
+    "body-hit": {
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.29,
+      "cooldown_ms": 65,
+      "duration_seconds": 0.48,
+      "loop": false
+    },
+    "heart-pickup": {
+      "stages": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.26,
+      "cooldown_ms": 170,
+      "duration_seconds": 0.84,
+      "loop": false
+    },
+    "horse-hooves": {
+      "stages": [
+        1,
+        4
+      ],
+      "bus": "sfx",
+      "gain": 0.2,
+      "cooldown_ms": 140,
+      "duration_seconds": 0.48,
+      "loop": false
+    },
+    "last-heart": {
+      "stages": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.22,
+      "cooldown_ms": 1600,
+      "duration_seconds": 1.32,
+      "loop": false
+    },
+    "outlaw-down": {
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.22,
+      "cooldown_ms": 290,
+      "duration_seconds": 0.92,
+      "loop": false
+    },
+    "outlaw-rifle": {
+      "stages": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.32,
+      "cooldown_ms": 80,
+      "duration_seconds": 1.04,
+      "loop": false
+    },
+    "stage-clear": {
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "bus": "music",
+      "gain": 0.22,
+      "cooldown_ms": 1500,
+      "duration_seconds": 9.090612,
+      "loop": false,
+      "stinger": true,
+      "limit": 3.6,
+      "fade": 0.24
+    },
+    "street-rain": {
+      "stages": [
+        1
+      ],
+      "bus": "ambience",
+      "gain": 0.08,
+      "cooldown_ms": 0,
+      "duration_seconds": 13,
+      "loop": true,
+      "start": 0,
+      "end": 12.99,
+      "crossfade": 0.18
+    },
+    "thunder": {
+      "stages": [
+        1,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.21,
+      "cooldown_ms": 3100,
+      "duration_seconds": 2.92,
+      "loop": false
+    },
+    "wave-call": {
+      "stages": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10
+      ],
+      "bus": "music",
+      "gain": 0.21,
+      "cooldown_ms": 1500,
+      "duration_seconds": 3.056327,
+      "loop": false,
+      "stinger": true,
+      "limit": 3,
+      "fade": 0.24
+    },
+    "boss-entry": {
+      "stages": [
+        2,
+        5,
+        8,
+        10
+      ],
+      "bus": "music",
+      "gain": 0.17,
+      "cooldown_ms": 1500,
+      "duration_seconds": 3.239184,
+      "loop": false,
+      "stinger": true,
+      "limit": 3.2,
+      "fade": 0.24
+    },
+    "boss-turn": {
+      "stages": [
+        2,
+        5,
+        8,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.29,
+      "cooldown_ms": 75,
+      "duration_seconds": 1.12,
+      "loop": false
+    },
+    "dry-click": {
+      "stages": [
+        2
+      ],
+      "bus": "sfx",
+      "gain": 0.29,
+      "cooldown_ms": 350,
+      "duration_seconds": 0.48,
+      "loop": false
+    },
+    "revolver-load": {
+      "stages": [
+        2
+      ],
+      "bus": "sfx",
+      "gain": 0.36,
+      "cooldown_ms": 300,
+      "duration_seconds": 0.56,
+      "loop": false
+    },
+    "syndicate-fight": {
+      "stages": [
+        2,
+        5,
+        8
+      ],
+      "bus": "music",
+      "gain": 0.18,
+      "cooldown_ms": 0,
+      "duration_seconds": 20.009796,
+      "loop": true,
+      "start": 0.02,
+      "end": 19.99,
+      "crossfade": 0.28
+    },
+    "velvet-deal": {
+      "stages": [
+        2
+      ],
+      "bus": "sfx",
+      "gain": 0.31,
+      "cooldown_ms": 600,
+      "duration_seconds": 0.84,
+      "loop": false
+    },
+    "tower-alarm": {
+      "stages": [
+        3
+      ],
+      "bus": "sfx",
+      "gain": 0.36,
+      "cooldown_ms": 1800,
+      "duration_seconds": 2.76,
+      "loop": false
+    },
+    "iron-cannon": {
+      "stages": [
+        5,
+        8,
+        9,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.45,
+      "cooldown_ms": 170,
+      "duration_seconds": 1.84,
+      "loop": false
+    },
+    "river-current": {
+      "stages": [
+        5
+      ],
+      "bus": "ambience",
+      "gain": 0.065,
+      "cooldown_ms": 0,
+      "duration_seconds": 13,
+      "loop": true,
+      "start": 0,
+      "end": 12.99,
+      "crossfade": 0.18
+    },
+    "river-splash": {
+      "stages": [
+        5
+      ],
+      "bus": "sfx",
+      "gain": 0.27,
+      "cooldown_ms": 400,
+      "duration_seconds": 1.08,
+      "loop": false
+    },
+    "mine-rails": {
+      "stages": [
+        6
+      ],
+      "bus": "ambience",
+      "gain": 0.08,
+      "cooldown_ms": 0,
+      "duration_seconds": 12,
+      "loop": true,
+      "start": 0.01,
+      "end": 11.99,
+      "crossfade": 0.18
+    },
+    "rail-switch": {
+      "stages": [
+        6
+      ],
+      "bus": "sfx",
+      "gain": 0.32,
+      "cooldown_ms": 220,
+      "duration_seconds": 0.84,
+      "loop": false
+    },
+    "bank-bell": {
+      "stages": [
+        7
+      ],
+      "bus": "sfx",
+      "gain": 0.23,
+      "cooldown_ms": 1450,
+      "duration_seconds": 1.24,
+      "loop": false
+    },
+    "safe-pin": {
+      "stages": [
+        7
+      ],
+      "bus": "sfx",
+      "gain": 0.25,
+      "cooldown_ms": 60,
+      "duration_seconds": 0.48,
+      "loop": false
+    },
+    "vault-open": {
+      "stages": [
+        7
+      ],
+      "bus": "sfx",
+      "gain": 0.33,
+      "cooldown_ms": 1000,
+      "duration_seconds": 2.04,
+      "loop": false
+    },
+    "mortar-fall": {
+      "stages": [
+        8
+      ],
+      "bus": "sfx",
+      "gain": 0.28,
+      "cooldown_ms": 600,
+      "duration_seconds": 1.44,
+      "loop": false
+    },
+    "stone-break": {
+      "stages": [
+        8
+      ],
+      "bus": "sfx",
+      "gain": 0.3,
+      "cooldown_ms": 110,
+      "duration_seconds": 1.16,
+      "loop": false
+    },
+    "gatling-heat": {
+      "stages": [
+        9
+      ],
+      "bus": "sfx",
+      "gain": 0.25,
+      "cooldown_ms": 800,
+      "duration_seconds": 1,
+      "loop": false
+    },
+    "gatling-ready": {
+      "stages": [
+        9
+      ],
+      "bus": "sfx",
+      "gain": 0.27,
+      "cooldown_ms": 800,
+      "duration_seconds": 0.56,
+      "loop": false
+    },
+    "gatling-shot": {
+      "stages": [
+        9
+      ],
+      "bus": "sfx",
+      "gain": 0.34,
+      "cooldown_ms": 25,
+      "duration_seconds": 0.48,
+      "loop": false,
+      "limit": 0.16,
+      "fade": 0.055
+    },
+    "gatling-vent": {
+      "stages": [
+        9
+      ],
+      "bus": "sfx",
+      "gain": 0.3,
+      "cooldown_ms": 650,
+      "duration_seconds": 2.08,
+      "loop": false
+    },
+    "ranch-fire": {
+      "stages": [
+        9
+      ],
+      "bus": "ambience",
+      "gain": 0.065,
+      "cooldown_ms": 0,
+      "duration_seconds": 12,
+      "loop": true,
+      "start": 0,
+      "end": 11.99,
+      "crossfade": 0.18
+    },
+    "ranch-siege": {
+      "stages": [
+        9
+      ],
+      "bus": "music",
+      "gain": 0.17,
+      "cooldown_ms": 0,
+      "duration_seconds": 21.995102,
+      "loop": true,
+      "start": 0.02,
+      "end": 21.99,
+      "crossfade": 0.28
+    },
+    "engine-charge": {
+      "stages": [
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.35,
+      "cooldown_ms": 1200,
+      "duration_seconds": 1.88,
+      "loop": false
+    },
+    "legend-win": {
+      "stages": [
+        10
+      ],
+      "bus": "music",
+      "gain": 0.24,
+      "cooldown_ms": 1500,
+      "duration_seconds": 12.120816,
+      "loop": false,
+      "stinger": true,
+      "limit": 5.4,
+      "fade": 0.24
+    },
+    "board-step": {
+      "stages": [
+        1,
+        2,
+        6,
+        7,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.13,
+      "cooldown_ms": 115,
+      "duration_seconds": 0.48,
+      "loop": false
+    },
+    "carbine-shot": {
+      "stages": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.47,
+      "cooldown_ms": 25,
+      "duration_seconds": 0.64,
+      "loop": false
+    },
+    "cattle-rush": {
+      "stages": [
+        1
+      ],
+      "bus": "sfx",
+      "gain": 0.21,
+      "cooldown_ms": 2500,
+      "duration_seconds": 2.76,
+      "loop": false
+    },
+    "glass-break": {
+      "stages": [
+        1,
+        2,
+        3
+      ],
+      "bus": "sfx",
+      "gain": 0.24,
+      "cooldown_ms": 130,
+      "duration_seconds": 0.88,
+      "loop": false
+    },
+    "menu-click": {
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "bus": "ui",
+      "gain": 0.15,
+      "cooldown_ms": 80,
+      "duration_seconds": 0.48,
+      "loop": false
+    },
+    "mud-step": {
+      "stages": [
+        1,
+        3,
+        4,
+        8,
+        9
+      ],
+      "bus": "sfx",
+      "gain": 0.13,
+      "cooldown_ms": 115,
+      "duration_seconds": 0.48,
+      "loop": false
+    },
+    "outlaw-yell": {
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.16,
+      "cooldown_ms": 4600,
+      "duration_seconds": 0.84,
+      "loop": false
+    },
+    "pouch-fill": {
+      "stages": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.25,
+      "cooldown_ms": 135,
+      "duration_seconds": 0.6,
+      "loop": false
+    },
+    "power-up": {
+      "stages": [
+        1,
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.27,
+      "cooldown_ms": 180,
+      "duration_seconds": 0.88,
+      "loop": false
+    },
+    "ride-lost": {
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "bus": "music",
+      "gain": 0.18,
+      "cooldown_ms": 1500,
+      "duration_seconds": 3.761633,
+      "loop": false,
+      "stinger": true,
+      "limit": 3.7,
+      "fade": 0.24
+    },
+    "scatter-shot": {
+      "stages": [
+        1,
+        2,
+        4,
+        6,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.52,
+      "cooldown_ms": 35,
+      "duration_seconds": 0.8,
+      "loop": false
+    },
+    "tonic-sip": {
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.24,
+      "cooldown_ms": 800,
+      "duration_seconds": 1.04,
+      "loop": false
+    },
+    "boss-fall": {
+      "stages": [
+        2,
+        5,
+        8,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.23,
+      "cooldown_ms": 1400,
+      "duration_seconds": 2.08,
+      "loop": false
+    },
+    "chandelier-fall": {
+      "stages": [
+        2
+      ],
+      "bus": "sfx",
+      "gain": 0.31,
+      "cooldown_ms": 800,
+      "duration_seconds": 1.52,
+      "loop": false
+    },
+    "saloon-room": {
+      "stages": [
+        2
+      ],
+      "bus": "ambience",
+      "gain": 0.08,
+      "cooldown_ms": 0,
+      "duration_seconds": 12,
+      "loop": true,
+      "start": 0,
+      "end": 11.99,
+      "crossfade": 0.18
+    },
+    "saloon-stride": {
+      "stages": [
+        2
+      ],
+      "bus": "music",
+      "gain": 0.17,
+      "cooldown_ms": 0,
+      "duration_seconds": 23.24898,
+      "loop": true,
+      "start": 0.04,
+      "end": 23.18,
+      "crossfade": 0.28
+    },
+    "steady-breath": {
+      "stages": [
+        3
+      ],
+      "bus": "sfx",
+      "gain": 0.16,
+      "cooldown_ms": 950,
+      "duration_seconds": 1.16,
+      "loop": false
+    },
+    "tower-gust": {
+      "stages": [
+        3
+      ],
+      "bus": "ambience",
+      "gain": 0.08,
+      "cooldown_ms": 0,
+      "duration_seconds": 11,
+      "loop": true,
+      "start": 0,
+      "end": 10.99,
+      "crossfade": 0.18
+    },
+    "tower-rifle": {
+      "stages": [
+        3
+      ],
+      "bus": "sfx",
+      "gain": 0.52,
+      "cooldown_ms": 120,
+      "duration_seconds": 1.72,
+      "loop": false
+    },
+    "canyon-ride": {
+      "stages": [
+        4
+      ],
+      "bus": "music",
+      "gain": 0.17,
+      "cooldown_ms": 0,
+      "duration_seconds": 20.062041,
+      "loop": true,
+      "start": 0.02,
+      "end": 20.04,
+      "crossfade": 0.28
+    },
+    "canyon-wind": {
+      "stages": [
+        4
+      ],
+      "bus": "ambience",
+      "gain": 0.08,
+      "cooldown_ms": 0,
+      "duration_seconds": 11,
+      "loop": true,
+      "start": 0,
+      "end": 10.99,
+      "crossfade": 0.18
+    },
+    "ember-hit": {
+      "stages": [
+        4,
+        6,
+        9,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.21,
+      "cooldown_ms": 135,
+      "duration_seconds": 0.680249,
+      "loop": false
+    },
+    "boiler-vent": {
+      "stages": [
+        5,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.27,
+      "cooldown_ms": 180,
+      "duration_seconds": 1.64,
+      "loop": false
+    },
+    "paddlewheel": {
+      "stages": [
+        5
+      ],
+      "bus": "ambience",
+      "gain": 0.085,
+      "cooldown_ms": 0,
+      "duration_seconds": 9,
+      "loop": true,
+      "start": 0.13,
+      "end": 8.97,
+      "crossfade": 0.18
+    },
+    "river-run": {
+      "stages": [
+        5
+      ],
+      "bus": "music",
+      "gain": 0.17,
+      "cooldown_ms": 0,
+      "duration_seconds": 18.755918,
+      "loop": true,
+      "start": 0.04,
+      "end": 18.69,
+      "crossfade": 0.28
+    },
+    "bat-pass": {
+      "stages": [
+        6
+      ],
+      "bus": "sfx",
+      "gain": 0.22,
+      "cooldown_ms": 600,
+      "duration_seconds": 1.24,
+      "loop": false
+    },
+    "cart-land": {
+      "stages": [
+        6
+      ],
+      "bus": "sfx",
+      "gain": 0.27,
+      "cooldown_ms": 300,
+      "duration_seconds": 0.8,
+      "loop": false
+    },
+    "mine-pulse": {
+      "stages": [
+        6
+      ],
+      "bus": "music",
+      "gain": 0.17,
+      "cooldown_ms": 0,
+      "duration_seconds": 19.461224,
+      "loop": true,
+      "start": 0.1,
+      "end": 19.42,
+      "crossfade": 0.28
+    },
+    "bank-room": {
+      "stages": [
+        7
+      ],
+      "bus": "ambience",
+      "gain": 0.08,
+      "cooldown_ms": 0,
+      "duration_seconds": 12,
+      "loop": true,
+      "start": 0,
+      "end": 11.99,
+      "crossfade": 0.18
+    },
+    "clock-tick": {
+      "stages": [
+        7,
+        9
+      ],
+      "bus": "ui",
+      "gain": 0.16,
+      "cooldown_ms": 750,
+      "duration_seconds": 0.48,
+      "loop": false
+    },
+    "silent-hold": {
+      "stages": [
+        7
+      ],
+      "bus": "sfx",
+      "gain": 0.18,
+      "cooldown_ms": 250,
+      "duration_seconds": 0.8,
+      "loop": false
+    },
+    "grave-dirge": {
+      "stages": [
+        8
+      ],
+      "bus": "music",
+      "gain": 0.17,
+      "cooldown_ms": 0,
+      "duration_seconds": 21.995102,
+      "loop": true,
+      "start": 0.03,
+      "end": 21.98,
+      "crossfade": 0.28
+    },
+    "grave-wind": {
+      "stages": [
+        8
+      ],
+      "bus": "ambience",
+      "gain": 0.08,
+      "cooldown_ms": 0,
+      "duration_seconds": 14,
+      "loop": true,
+      "start": 0.01,
+      "end": 13.98,
+      "crossfade": 0.18
+    },
+    "bruiser-blow": {
+      "stages": [
+        9
+      ],
+      "bus": "sfx",
+      "gain": 0.27,
+      "cooldown_ms": 550,
+      "duration_seconds": 0.6,
+      "loop": false
+    },
+    "gatling-mount": {
+      "stages": [
+        9
+      ],
+      "bus": "sfx",
+      "gain": 0.31,
+      "cooldown_ms": 130,
+      "duration_seconds": 0.84,
+      "loop": false
+    },
+    "express-run": {
+      "stages": [
+        10
+      ],
+      "bus": "music",
+      "gain": 0.17,
+      "cooldown_ms": 0,
+      "duration_seconds": 21.995102,
+      "loop": true,
+      "start": 0.02,
+      "end": 21.47,
+      "crossfade": 0.28
+    },
+    "trestle-rattle": {
+      "stages": [
+        10
+      ],
+      "bus": "ambience",
+      "gain": 0.065,
+      "cooldown_ms": 0,
+      "duration_seconds": 10,
+      "loop": true,
+      "start": 0,
+      "end": 9.99,
+      "crossfade": 0.18
+    },
+    "gold-shot": {
+      "stages": [
+        1,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.43,
+      "cooldown_ms": 25,
+      "duration_seconds": 0.48,
+      "loop": false
+    },
+    "loot-drop": {
+      "stages": [
+        1,
+        2,
+        4,
+        6,
+        10
+      ],
+      "bus": "sfx",
+      "gain": 0.17,
+      "cooldown_ms": 180,
+      "duration_seconds": 0.48,
+      "loop": false
+    },
+    "menu-hover": {
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "bus": "ui",
+      "gain": 0.085,
+      "cooldown_ms": 110,
+      "duration_seconds": 0.48,
+      "loop": false
+    },
+    "wanted-paper": {
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "bus": "ui",
+      "gain": 0.14,
+      "cooldown_ms": 500,
+      "duration_seconds": 0.8,
+      "loop": false
+    },
+    "scope-click": {
+      "stages": [
+        3
+      ],
+      "bus": "sfx",
+      "gain": 0.19,
+      "cooldown_ms": 140,
+      "duration_seconds": 0.48,
+      "loop": false
+    },
+    "tower-watch": {
+      "stages": [
+        3
+      ],
+      "bus": "music",
+      "gain": 0.17,
+      "cooldown_ms": 0,
+      "duration_seconds": 24.973061,
+      "loop": true,
+      "start": 0.04,
+      "end": 24.78,
+      "crossfade": 0.28
+    },
+    "bank-stealth": {
+      "stages": [
+        7
+      ],
+      "bus": "music",
+      "gain": 0.17,
+      "cooldown_ms": 0,
+      "duration_seconds": 24.058776,
+      "loop": true,
+      "start": 0.03,
+      "end": 23.98,
+      "crossfade": 0.28
+    }
+  }
+}
