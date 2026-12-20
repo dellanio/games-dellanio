@@ -1,1 +1,14 @@
+Frontier Storm — Stage 1
+
+ElevenLabs generated fase1.mp3 on 2026-12-20 on the paid plan. The supplied
+stereo MP3 is approximately 120 seconds long. Playback starts at the beginning
+and repeats 40 bars from 8.200 s to 112.547 s at about 92 BPM. The game blends
+the final 160 ms of this loop into the matching opening phrase to skip the
+recording's fade and silence. The source MP3 remains unchanged.
+
+The same delivery includes boone.mp3, recorded on 2026-12-20 with the custom
+ElevenLabs voice Marshal Cole. His line is “Justice rides with a steady hand.”
+
+Original music brief
+
 A tense but hopeful frontier-western instrumental for the opening main-street stage, moving at a steady mid-tempo around 92 BPM. Use dry acoustic guitar, brushed snare, low upright bass, sparse harmonica and distant warm brass, leaving room for gunshots and dialogue. Build a subtle eight-bar lift when a wave starts, then return to a dusty loop with a clean two-to-three-minute seamless ending.

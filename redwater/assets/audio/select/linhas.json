@@ -1,5 +1,42 @@
 {
-  "hero": {"id":"hero","name":"The Drifter","voice":"Adult man, low warm baritone, restrained dust-bowl drawl","line":"Keep your eyes on the horizon."},
-  "josie": {"id":"josie","name":"Elena Vance","voice":"Adult woman, bright grounded mezzo, quick frontier cadence","line":"I never miss the second shot."},
-  "boone": {"id":"boone","name":"Marshal Cole","voice":"Adult Black man, deep resonant baritone, calm Southern frontier accent","line":"Justice rides with a steady hand."}
+  "version": 2,
+  "source": {
+    "provider": "ElevenLabs",
+    "date": "2026-12-20"
+  },
+  "voices": {
+    "hero": {
+      "id": "hero",
+      "name": "The Drifter",
+      "voice": "Callum",
+      "line": "Keep your eyes on the horizon.",
+      "file": "hero.mp3",
+      "plan": "free"
+    },
+    "josie": {
+      "id": "josie",
+      "name": "Elena Vance",
+      "voice": "Matilda",
+      "line": "I never miss the second shot.",
+      "file": "josie.mp3",
+      "plan": "free"
+    },
+    "boone": {
+      "id": "boone",
+      "name": "Marshal Cole",
+      "voice": "Marshal Cole",
+      "line": "Justice rides with a steady hand.",
+      "file": "boone.mp3",
+      "plan": "paid",
+      "voiceType": "custom"
+    }
+  },
+  "music": {
+    "file": "public/assets/audio/music/fase1.mp3",
+    "status": "present",
+    "provider": "ElevenLabs",
+    "date": "2026-12-20",
+    "plan": "paid",
+    "briefing": "../music/fase1-briefing.txt"
+  }
 }
