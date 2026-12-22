@@ -212,7 +212,8 @@
     },
     "dry-click": {
       "stages": [
-        2
+        2,
+        3
       ],
       "bus": "sfx",
       "gain": 0.29,
@@ -222,7 +223,8 @@
     },
     "revolver-load": {
       "stages": [
-        2
+        2,
+        3
       ],
       "bus": "sfx",
       "gain": 0.36,
