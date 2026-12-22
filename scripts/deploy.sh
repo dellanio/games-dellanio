@@ -8,10 +8,10 @@
 #   scripts/deploy.sh             publica o commit atual (o repositório precisa estar sem mudanças pendentes)
 #   scripts/deploy.sh --rollback  volta para a versão anterior
 #
-# Variáveis opcionais: GAMES_DEPLOY_HOST (padrão ubuntu@193.122.206.82) e GAMES_DEPLOY_KEY (padrão ~/.ssh/oci_dellanio).
+# Variáveis opcionais: GAMES_DEPLOY_HOST (padrão ubuntu@100.83.239.113) e GAMES_DEPLOY_KEY (padrão ~/.ssh/oci_dellanio).
 set -euo pipefail
 
-HOST="${GAMES_DEPLOY_HOST:-ubuntu@193.122.206.82}"
+HOST="${GAMES_DEPLOY_HOST:-ubuntu@100.83.239.113}"
 KEY="${GAMES_DEPLOY_KEY:-$HOME/.ssh/oci_dellanio}"
 BASE=/var/www/dellanio.com/games
 KEEP=3
