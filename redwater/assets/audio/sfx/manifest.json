@@ -172,13 +172,13 @@
         9,
         10
       ],
-      "bus": "music",
+      "bus": "sfx",
       "gain": 0.21,
       "cooldown_ms": 1500,
-      "duration_seconds": 3.056327,
+      "duration_seconds": 1.6,
       "loop": false,
       "stinger": true,
-      "limit": 3,
+      "limit": 1.6,
       "fade": 0.24
     },
     "boss-entry": {
@@ -188,7 +188,7 @@
         8,
         10
       ],
-      "bus": "music",
+      "bus": "sfx",
       "gain": 0.17,
       "cooldown_ms": 1500,
       "duration_seconds": 3.239184,
