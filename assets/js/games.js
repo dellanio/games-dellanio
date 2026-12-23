@@ -69,6 +69,20 @@ window.GAMES = [
     image: 'assets/img/last-chance-earth.webp'
   },
   {
+    id: 'terra-brasilis',
+    cat: 'estrategia',
+    file: 'TERRA_BRASILIS.EXE',
+    title: 'Terra Brasilis',
+    blurb: 'Estratégia por turnos num mapa de hexágonos em 3D: escolha um dos 27 estados, explore os biomas do Brasil e atravesse seis eras.',
+    tags: ['4X por turnos', '27 estados', 'Campanha'],
+    status: 'No ar',
+    genre: 'Estratégia 4X',
+    accent: '#ffc845',
+    tilt: 1.2,
+    url: 'terra-brasilis/',
+    image: 'assets/img/terra-brasilis.webp'
+  },
+  {
     id: 'pianco',
     cat: 'estrategia',
     file: 'PIANCO.EXE',

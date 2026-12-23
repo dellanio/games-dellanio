@@ -37,7 +37,7 @@ SHA=$(git rev-parse --short HEAD)
 REL="$(date -u +%Y%m%d-%H%M%S)-$SHA"
 
 # Vai para o servidor só o que o site usa (sem .claude, README ou scripts).
-git archive --format=tar HEAD index.html assets redwater last-chance-earth | "${SSH[@]}" "set -e
+git archive --format=tar HEAD index.html assets redwater last-chance-earth terra-brasilis | "${SSH[@]}" "set -e
   mkdir -p $BASE/releases/$REL
   tar -x -C $BASE/releases/$REL
   cd $BASE/releases/$REL
