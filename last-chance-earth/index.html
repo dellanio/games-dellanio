@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8"><title>Last Chance: Earth</title>
 <meta name="description" content="Last Chance: Earth • Protótipo local. Efeitos sonoros gerados com ElevenLabs (elevenlabs.io).">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <link rel="icon" href="data:,">
 <style>
 body{margin:0;overflow:hidden;background:#111111}
@@ -84,9 +84,48 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
   #briefing ol{margin-top:.36em;gap:.24em}
   #briefing footer{flex-direction:row;align-items:center}
 }
+#touch,#rotate{display:none}
+.touch,.touch body{position:fixed;inset:0;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+.touch canvas{touch-action:none}
+.touch #briefing button{min-height:52px;touch-action:manipulation}
+.touch #briefing button kbd{display:none}
+.touch #touch:not([hidden]){display:block;position:fixed;inset:0;pointer-events:none;font:700 12px Bahnschrift,"Segoe UI",Arial,sans-serif;color:#f4f8fc}
+#touch>*{position:absolute;pointer-events:auto;touch-action:none}
+#touch .zone{left:0;bottom:0;width:42%;height:58%}
+#touch .stick{position:absolute;left:calc(84px + env(safe-area-inset-left));top:calc(100% - 76px - env(safe-area-inset-bottom));width:112px;height:112px;margin:-56px;border-radius:50%;border:2px solid #dce8f055;background:#0a101845;pointer-events:none}
+#touch .stick i{position:absolute;inset:32px;border-radius:50%;background:#dce8f08c}
+#touch .stick.on{border-color:#ffcb82b0}
+#touch button{display:flex;align-items:center;justify-content:center;padding:0;margin:0;border-radius:50%;border:2px solid #dce8f080;background:#0a101899;color:inherit;font:inherit;letter-spacing:.03em}
+#touch button[hidden]{display:none}
+#touch button:active,#touch button.down{background:#ffad58cc;color:#151c22}
+#touch button.off{opacity:.38}
+#touch .dash{right:calc(16px + env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));width:80px;height:80px;border-color:#ffcb82c0;font-size:11px}
+#touch .act{right:calc(108px + env(safe-area-inset-right));bottom:calc(14px + env(safe-area-inset-bottom));width:64px;height:64px}
+#touch .exit{right:calc(24px + env(safe-area-inset-right));bottom:calc(108px + env(safe-area-inset-bottom));width:72px;height:72px;border-color:#86ead3;font-size:11px}
+#touch .pause,#touch .zoom{top:calc(2px + env(safe-area-inset-top));width:48px;height:48px;border-radius:12px;font-size:17px}
+#touch .zoom{top:calc(56px + env(safe-area-inset-top))}
+@media(orientation:portrait){
+  .touch #touch{display:none!important}
+  .touch #briefing{visibility:hidden}
+  .touch #briefing::backdrop{background:none}
+  .touch #rotate{display:flex;position:fixed;inset:0;z-index:9;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:32px;text-align:center;background:#0d1721;color:#f4f8fc;font:600 17px/1.45 Bahnschrift,"Segoe UI",Arial,sans-serif}
+  #rotate i{width:54px;height:96px;border:3px solid #ffcb82;border-radius:10px;animation:turn 2.2s ease-in-out infinite}
+  #rotate strong{font-size:26px;text-transform:uppercase}
+}
+@keyframes turn{0%,20%{transform:rotate(0)}65%,100%{transform:rotate(-90deg)}}
+@media(prefers-reduced-motion:reduce){#rotate i{animation:none;transform:rotate(-90deg)}}
 </style>
 </head><body>
 <canvas id="world"></canvas><canvas id="overlay"></canvas>
+<div id="touch" hidden>
+  <div class="zone"><div class="stick"><i></i></div></div>
+  <button type="button" class="dash">ARRANCADA</button>
+  <button type="button" class="act">AÇÃO</button>
+  <button type="button" class="exit" hidden><span>SAIR</span></button>
+  <button type="button" class="zoom" aria-label="Zoom">⌕</button>
+  <button type="button" class="pause" aria-label="Pausar">❚❚</button>
+</div>
+<div id="rotate" role="status"><i></i><strong>Gire o aparelho</strong><span>O jogo usa a tela deitada.<br>Se não girar, desligue o bloqueio de rotação.</span></div>
 <dialog id="briefing" aria-labelledby="phase-name" aria-describedby="phase-goals">
   <header>
     <div class="eyebrow"><span id="phase-number"></span><span class="paused">Jogo pausado</span></div>
