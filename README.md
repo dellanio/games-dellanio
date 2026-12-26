@@ -29,13 +29,16 @@ e abra http://localhost:5317.
 - **Dominó 3D**: a cópia que o dellanio.com já hospeda para o fliperama do boteco
   (https://dellanio.com/arcade/dellgames/domino-3d/). Para atualizar, veja `scripts/import-domino.mjs` naquele projeto.
 - **RedWater**: hospedado aqui, em `redwater/` (https://games.dellanio.com/redwater/). Para atualizar, gere o
-  build no projeto do jogo, rode `scripts/importar-redwater.sh` e publique. Abre em WebGL; `?webgpu` liga o WebGPU.
+  build no projeto do jogo, rode `.scripts/importar-redwater.sh` e publique. Abre em WebGL; `?webgpu` liga o WebGPU.
 - **Last Chance: Earth**: hospedado aqui, em `last-chance-earth/` (https://games.dellanio.com/last-chance-earth/).
   Para atualizar, rode `node build.mjs` no projeto `last-chance-earth` e copie `dist/` para `last-chance-earth/`.
   Os efeitos sonoros usam o plano gratuito da ElevenLabs (uso não comercial com atribuição).
 - **Terra Brasilis**: hospedado aqui, em `terra-brasilis/` (https://games.dellanio.com/terra-brasilis/). Para atualizar,
-  rode `npm run build` no projeto `game-tribes-brazil` e depois `scripts/importar-terra-brasilis.sh`.
+  rode `npm run build` no projeto `game-tribes-brazil` e depois `.scripts/importar-terra-brasilis.sh`.
   A capa foi gerada no Codex a partir de capturas do jogo.
+- **Espelho Mágico**: hospedado aqui, em `espelho-magico/` (https://games.dellanio.com/espelho-magico/). Para atualizar,
+  rode `npm ci` no projeto `game-espelho-magico` e depois `.scripts/importar-espelho-magico.sh`. O vídeo da câmera é
+  processado no navegador; nada é gravado nem enviado.
 
 ## Créditos
 
