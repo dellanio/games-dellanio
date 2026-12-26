@@ -83,6 +83,20 @@ window.GAMES = [
     image: 'assets/img/terra-brasilis.webp'
   },
   {
+    id: 'espelho-magico',
+    cat: 'novo',
+    file: 'ESPELHO_MAGICO.EXE',
+    title: 'Espelho Mágico',
+    blurb: 'A criança se vê pela câmera e estoura bolhas com a própria mão, no tempo dela e com um adulto junto. O vídeo não sai do navegador.',
+    tags: ['Infantil', 'Câmera', 'No computador'],
+    status: 'No ar',
+    genre: 'Infantil com câmera',
+    accent: '#5de3d8',
+    tilt: -0.9,
+    url: 'espelho-magico/',
+    image: 'assets/img/espelho-magico.webp'
+  },
+  {
     id: 'pianco',
     cat: 'estrategia',
     file: 'PIANCO.EXE',
