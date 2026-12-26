@@ -7,8 +7,8 @@
     <meta name="theme-color" content="#fff5dc" />
     <link rel="icon" href="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3e%3cdefs%3e%3clinearGradient%20id='a'%20x2='0.6'%20y2='1'%3e%3cstop%20stop-color='%23c7fbfc'/%3e%3cstop%20offset='.65'%20stop-color='%235de3d8'/%3e%3cstop%20offset='1'%20stop-color='%23ffbbbc'/%3e%3c/linearGradient%3e%3c/defs%3e%3ccircle%20cx='30'%20cy='34'%20r='26'%20fill='url(%23a)'%20stroke='%2312677e'%20stroke-width='3'/%3e%3cpath%20fill='none'%20stroke='white'%20stroke-width='5'%20stroke-linecap='round'%20d='M13%2030q2-11%2014-13'/%3e%3cpath%20d='M50%200Q52%2013%2063%2014Q52%2016%2050%2028Q48%2016%2037%2014Q48%2013%2050%200'%20fill='%23ffba42'%20stroke='%23fff9d6'%20stroke-width='2'/%3e%3c/svg%3e" />
     <title>Espelho Mágico</title>
-    <script type="module" crossorigin src="./assets/index-GVFLluWi.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DxiTwc8H.css">
+    <script type="module" crossorigin src="./assets/index-BjNBogPV.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BpzADsFo.css">
   </head>
   <body data-state="home">
     <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -72,15 +72,24 @@
             <svg aria-hidden="true"><use href="#pause-symbol" /></svg>
           </button>
         </div>
+        <div class="shelf">
+        <button class="arrow" id="prev" aria-label="Brincadeiras anteriores">‹</button>
         <div class="choices" role="radiogroup" aria-label="Escolha uma brincadeira">
           <label><input type="radio" name="game" value="bolhas" checked /><img alt="" />Bolhas</label>
           <label><input type="radio" name="game" value="imitar" /><img alt="" />Imitar</label>
           <label><input type="radio" name="game" value="olhar" /><img alt="" />Olhar junto</label>
+          <label><input type="radio" name="game" value="nevoa" /><img alt="" />Névoa</label>
+          <label><input type="radio" name="game" value="cesta" /><img alt="" />Cesta</label>
+          <label><input type="radio" name="game" value="sons" /><img alt="" />Sons no ar</label>
+          <label><input type="radio" name="game" value="vez" aria-label="Minha vez, sua vez" /><img alt="" />Minha vez</label>
+        </div>
+        <button class="arrow" id="next" aria-label="Mais brincadeiras">›</button>
         </div>
         <button class="primary" id="start">
           <svg aria-hidden="true"><use href="#play" /></svg>Jogar
         </button>
         <div class="input-choice">
+          <p class="duo">Uma mão de cada pessoa, uma de cada lado.</p>
           <p class="privacy">
             <svg aria-hidden="true"><use href="#lock" /></svg
             ><span id="privacy">A imagem fica só neste dispositivo.</span>
@@ -98,10 +107,14 @@
         <img id="farewell" alt="" hidden />
         <h2 id="message" aria-live="polite"></h2>
         <p id="detail"></p>
+        <p class="duo">Uma mão de cada pessoa, uma de cada lado.</p>
         <p id="audio-warning" role="status" hidden>Som indisponível. Você pode brincar em silêncio.</p>
+        <div class="decisions">
         <button class="primary" id="action">
           <svg aria-hidden="true"><use href="#play" /></svg><span></span>
         </button>
+        <button class="flat" id="again" hidden>Brincar de novo</button>
+        </div>
         <button class="flat" id="try-demo" hidden>Testar sem câmera</button>
         <div class="exits">
           <button class="flat" id="change" hidden>Trocar de brincadeira</button>
@@ -164,7 +177,7 @@
           >Cores
           <select id="colors" aria-label="Cores">
             <option value="lagoon">Lagoa</option>
-            <option value="mist">Névoa</option>
+            <option value="mist">Brisa</option>
             <option value="lilac">Lavanda</option>
           </select>
         </label>
@@ -186,6 +199,7 @@
         </label>
         <p id="hint" hidden>Uma lua avisa quando faltar pouco. Use + para ganhar mais 2 minutos.</p>
         <label class="row option">Manter no centro<input type="checkbox" id="center" /></label>
+        <label class="row option">Patinhas em Imitar<input type="checkbox" id="paws" checked /></label>
         <label class="row option">Reduzir movimento<input type="checkbox" id="reduce" /></label>
         <label class="row option" id="simulate-option"
           >Testar sem câmera<input type="checkbox" id="simulate"
