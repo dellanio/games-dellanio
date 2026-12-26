@@ -55,6 +55,69 @@
           "clips": [
             "Walk"
           ]
+        },
+        {
+          "file": "assets/models/bosses/anims/velvet_pulo.glb",
+          "sizeMB": 0.08,
+          "clips": [
+            "Jump"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/velvet_cambalhota.glb",
+          "sizeMB": 0.09,
+          "clips": [
+            "Backflip"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/velvet_salto-longo.glb",
+          "sizeMB": 0.1,
+          "clips": [
+            "LongJump"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/velvet_apoio-e-queda.glb",
+          "sizeMB": 0.11,
+          "clips": [
+            "Vault"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/velvet_salto-e-rolamento.glb",
+          "sizeMB": 0.12,
+          "clips": [
+            "DiveRoll"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/velvet_corrida-e-freada.glb",
+          "sizeMB": 0.08,
+          "clips": [
+            "RunStop"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/velvet_corre-atirando.glb",
+          "sizeMB": 0.05,
+          "clips": [
+            "RunShoot"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/velvet_recarga-correndo.glb",
+          "sizeMB": 0.13,
+          "clips": [
+            "RunReload"
+          ]
+        },
+        {
+          "file": "assets/models/bosses/anims/velvet_saque.glb",
+          "sizeMB": 0.22,
+          "clips": [
+            "Draw"
+          ]
         }
       ],
       "bones": {
