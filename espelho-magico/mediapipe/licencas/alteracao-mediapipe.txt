@@ -1,0 +1,1 @@
+Espelho Mágico — a distribuição JavaScript do MediaPipe Tasks Vision 1.5.0 foi modificada para remover a coleta e o envio de métricas. O modelo da mão e o WebAssembly permanecem originais.

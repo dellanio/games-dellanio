@@ -4,16 +4,15 @@
     <meta charset="UTF-8" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#d7f8ea" />
+    <meta name="theme-color" content="#fff5dc" />
     <link rel="icon" href="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3e%3cdefs%3e%3clinearGradient%20id='a'%20x2='0.6'%20y2='1'%3e%3cstop%20stop-color='%23c7fbfc'/%3e%3cstop%20offset='.65'%20stop-color='%235de3d8'/%3e%3cstop%20offset='1'%20stop-color='%23ffbbbc'/%3e%3c/linearGradient%3e%3c/defs%3e%3ccircle%20cx='30'%20cy='34'%20r='26'%20fill='url(%23a)'%20stroke='%2312677e'%20stroke-width='3'/%3e%3cpath%20fill='none'%20stroke='white'%20stroke-width='5'%20stroke-linecap='round'%20d='M13%2030q2-11%2014-13'/%3e%3cpath%20d='M50%200Q52%2013%2063%2014Q52%2016%2050%2028Q48%2016%2037%2014Q48%2013%2050%200'%20fill='%23ffba42'%20stroke='%23fff9d6'%20stroke-width='2'/%3e%3c/svg%3e" />
-    <link rel="preload" as="image" href="./arte/laguna.webp" />
-    <link rel="preload" as="image" href="./arte/laguna-vertical.webp" />
-    <title>Espelho Mágico · Bolhas</title>
-    <script type="module" crossorigin src="./assets/index-6LC_Fa_s.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D3CnX72c.css">
+    <title>Espelho Mágico</title>
+    <script type="module" crossorigin src="./assets/index-GVFLluWi.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DxiTwc8H.css">
   </head>
   <body data-state="home">
     <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="pause-symbol" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4" /></symbol>
       <symbol id="play" viewBox="0 0 24 24">
         <path
           fill="currentColor"
@@ -49,6 +48,13 @@
       </symbol>
     </svg>
 
+    <!-- As duas orientações são carregadas antes da partida, inclusive para uso sem rede. -->
+    <div class="scenery" aria-hidden="true">
+      <img class="garden wide" src="./arte/jardim.webp" alt="" />
+      <img class="garden tall" src="./arte/jardim-vertical.webp" alt="" />
+      <img class="lagoon wide" src="./arte/laguna.webp" alt="" />
+      <img class="lagoon tall" src="./arte/laguna-vertical.webp" alt="" />
+    </div>
     <main>
       <section id="home" aria-labelledby="title">
         <h1 id="title" aria-label="Espelho Mágico">
@@ -57,13 +63,30 @@
           <svg class="spark right" aria-hidden="true"><use href="#star" /></svg>
           <svg class="spark small" aria-hidden="true"><use href="#star" /></svg>
         </h1>
+        <div id="mirror" role="group" aria-label="Prévia da brincadeira">
+          <img class="frame" src="./arte/espelho.webp" alt="" />
+          <svg class="glint one" aria-hidden="true"><use href="#star" /></svg>
+          <svg class="glint two" aria-hidden="true"><use href="#star" /></svg>
+          <svg class="glint three" aria-hidden="true"><use href="#star" /></svg>
+          <button id="preview-toggle" class="round" aria-label="Pausar prévia">
+            <svg aria-hidden="true"><use href="#pause-symbol" /></svg>
+          </button>
+        </div>
+        <div class="choices" role="radiogroup" aria-label="Escolha uma brincadeira">
+          <label><input type="radio" name="game" value="bolhas" checked /><img alt="" />Bolhas</label>
+          <label><input type="radio" name="game" value="imitar" /><img alt="" />Imitar</label>
+          <label><input type="radio" name="game" value="olhar" /><img alt="" />Olhar junto</label>
+        </div>
         <button class="primary" id="start">
           <svg aria-hidden="true"><use href="#play" /></svg>Jogar
         </button>
-        <p class="privacy">
-          <svg aria-hidden="true"><use href="#lock" /></svg
-          ><span id="privacy">A imagem fica só neste dispositivo.</span>
-        </p>
+        <div class="input-choice">
+          <p class="privacy">
+            <svg aria-hidden="true"><use href="#lock" /></svg
+            ><span id="privacy">A imagem fica só neste dispositivo.</span>
+          </p>
+          <button id="quick-demo" aria-describedby="privacy">Usar mouse ou toque</button>
+        </div>
       </section>
 
       <div class="scene" hidden>
@@ -72,13 +95,18 @@
       </div>
 
       <section class="panel" id="notice" hidden aria-labelledby="message">
+        <img id="farewell" alt="" hidden />
         <h2 id="message" aria-live="polite"></h2>
         <p id="detail"></p>
+        <p id="audio-warning" role="status" hidden>Som indisponível. Você pode brincar em silêncio.</p>
         <button class="primary" id="action">
           <svg aria-hidden="true"><use href="#play" /></svg><span></span>
         </button>
         <button class="flat" id="try-demo" hidden>Testar sem câmera</button>
-        <button class="flat" id="finish">Encerrar</button>
+        <div class="exits">
+          <button class="flat" id="change" hidden>Trocar de brincadeira</button>
+          <button class="flat" id="finish">Encerrar</button>
+        </div>
       </section>
     </main>
 
@@ -98,24 +126,76 @@
       </button>
     </div>
 
+    <div id="guide" role="group" aria-label="Demonstração" hidden>
+      <button class="round" id="repeat" aria-label="Repetir" title="Repetir">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2 7M4 5v6h6" /></svg>
+      </button>
+      <button class="round" id="advance" aria-label="Avançar" title="Avançar">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 5l10 7-10 7Z" fill="currentColor" />
+          <path d="M19 5v14" stroke-width="3" />
+        </svg>
+      </button>
+    </div>
+    <div id="goodbye" hidden>
+      <span role="status">
+        <svg aria-hidden="true" viewBox="0 0 48 48">
+          <path fill="#ffcf55" d="M29 4a20 20 0 1 0 15 27A19 19 0 0 1 29 4Z" />
+          <path d="M11 24q4 5 8 0m-3 7q4 4 8 0" />
+          <path fill="#ffcf55" d="M38 5q1 8 7 9q-6 1-7 9q-1-8-7-9q6-1 7-9Z" />
+        </svg>
+        <span class="visually-hidden">A brincadeira vai terminar em breve.</span>
+      </span>
+      <button id="extend" aria-label="Prolongar por dois minutos" title="Prolongar por dois minutos">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke-width="3" /></svg>
+      </button>
+    </div>
     <dialog aria-labelledby="adjust-title">
       <form method="dialog">
         <div class="row">
           <h2 id="adjust-title">Ajustes</h2>
-          <button class="round" aria-label="Fechar ajustes" autofocus>
+          <button class="round" value="apply" aria-label="Fechar ajustes" autofocus>
             <svg aria-hidden="true"><use href="#close" /></svg>
           </button>
         </div>
         <div class="row"><label for="volume">Volume</label><output for="volume">10%</output></div>
         <input type="range" id="volume" value="10" min="0" max="100" />
+        <label class="row option"
+          >Cores
+          <select id="colors" aria-label="Cores">
+            <option value="lagoon">Lagoa</option>
+            <option value="mist">Névoa</option>
+            <option value="lilac">Lavanda</option>
+          </select>
+        </label>
+        <label class="row option"
+          >Ritmo
+          <select id="pace" aria-label="Ritmo">
+            <option value="normal">Padrão</option>
+            <option value="slow">Lento</option>
+          </select>
+        </label>
+        <label class="row option"
+          >Duração
+          <select id="duration" aria-label="Duração" aria-describedby="hint">
+            <option value="0">Livre</option>
+            <option value="2">2 minutos</option>
+            <option value="5">5 minutos</option>
+            <option value="10">10 minutos</option>
+          </select>
+        </label>
+        <p id="hint" hidden>Uma lua avisa quando faltar pouco. Use + para ganhar mais 2 minutos.</p>
         <label class="row option">Manter no centro<input type="checkbox" id="center" /></label>
         <label class="row option">Reduzir movimento<input type="checkbox" id="reduce" /></label>
         <label class="row option" id="simulate-option"
           >Testar sem câmera<input type="checkbox" id="simulate"
         /></label>
-        <button class="done">Pronto</button>
+        <button class="reset" type="button" id="restore">Restaurar padrões</button>
+        <div class="actions">
+          <button value="cancel">Cancelar</button>
+          <button class="done" value="apply">Pronto</button>
+        </div>
       </form>
     </dialog>
-    <p id="audio-warning" role="status" hidden>Som indisponível. Você pode brincar em silêncio.</p>
   </body>
 </html>
