@@ -87,7 +87,7 @@ window.GAMES = [
     cat: 'novo',
     file: 'ESPELHO_MAGICO.EXE',
     title: 'Espelho Mágico',
-    blurb: 'Escolha entre Bolhas, Imitar, Olhar junto, Névoa, Cesta, Sons no ar e Minha vez, sua vez. O vídeo não sai do navegador.',
+    blurb: 'Escolha entre Bolhas, Imitar, Encaixe, Névoa, Cesta, Sons no ar e Minha vez, sua vez. O vídeo não sai do navegador.',
     tags: ['Infantil', 'Câmera', 'No computador'],
     status: 'No ar',
     genre: 'Infantil com câmera',
