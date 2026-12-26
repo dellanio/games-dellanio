@@ -6,6 +6,7 @@
         1,
         4,
         5,
+        7,
         8,
         10
       ],
@@ -232,7 +233,8 @@
     "revolver-load": {
       "stages": [
         2,
-        3
+        3,
+        7
       ],
       "bus": "sfx",
       "gain": 0.36,
@@ -257,7 +259,8 @@
     },
     "velvet-deal": {
       "stages": [
-        2
+        2,
+        7
       ],
       "bus": "sfx",
       "gain": 0.31,
@@ -267,7 +270,9 @@
     },
     "tower-alarm": {
       "stages": [
-        3
+        3,
+        7,
+        9
       ],
       "bus": "sfx",
       "gain": 0.36,
@@ -303,7 +308,8 @@
     },
     "river-splash": {
       "stages": [
-        5
+        5,
+        9
       ],
       "bus": "sfx",
       "gain": 0.27,
@@ -326,7 +332,8 @@
     },
     "rail-switch": {
       "stages": [
-        6
+        6,
+        7
       ],
       "bus": "sfx",
       "gain": 0.32,
@@ -376,6 +383,7 @@
     },
     "stone-break": {
       "stages": [
+        7,
         8
       ],
       "bus": "sfx",
@@ -454,6 +462,7 @@
     },
     "engine-charge": {
       "stages": [
+        9,
         10
       ],
       "bus": "sfx",
@@ -521,7 +530,9 @@
       "stages": [
         1,
         2,
-        3
+        3,
+        7,
+        9
       ],
       "bus": "sfx",
       "gain": 0.24,
@@ -587,6 +598,7 @@
         2,
         4,
         6,
+        7,
         8,
         10
       ],
@@ -740,7 +752,8 @@
     },
     "tower-rifle": {
       "stages": [
-        3
+        3,
+        9
       ],
       "bus": "sfx",
       "gain": 0.52,
@@ -836,7 +849,8 @@
     },
     "cart-land": {
       "stages": [
-        6
+        6,
+        7
       ],
       "bus": "sfx",
       "gain": 0.27,
@@ -1028,7 +1042,9 @@
     },
     "scope-click": {
       "stages": [
-        3
+        3,
+        7,
+        9
       ],
       "bus": "sfx",
       "gain": 0.19,
