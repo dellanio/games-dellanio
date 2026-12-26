@@ -97,6 +97,20 @@ window.GAMES = [
     image: 'assets/img/espelho-magico.webp'
   },
   {
+    id: 'evolui',
+    cat: 'novo',
+    file: 'EVOLUI.EXE',
+    title: 'Evoluí',
+    blurb: 'Encaixe formas no trem, combine figuras ou use a prancha Minha Voz. Abra a porta verde para explorar o Jardim da Ciranda.',
+    tags: ['19 atividades', '3D', 'Toque ou mouse'],
+    status: 'No ar',
+    genre: 'Escola de descobertas',
+    accent: '#ffb878',
+    tilt: 0.7,
+    url: 'evolui/',
+    image: 'assets/img/evolui.webp'
+  },
+  {
     id: 'pianco',
     cat: 'estrategia',
     file: 'PIANCO.EXE',

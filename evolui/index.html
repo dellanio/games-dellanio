@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f1df" />
+    <meta name="description" content="Uma escola de brincadeiras e descobertas, no seu ritmo." />
+    <title>Evolui | Escola de descobertas</title>
+    <!-- Critical first paint. Keep this independent of the scene and its assets. -->
+    <style>#evolui-loading{z-index:1000;overscroll-behavior:contain;color:#214b47;text-align:center;background:radial-gradient(at 46% 36%,#fffcf2f5 10%,#fff4e2bf 49%,#eeb67555),repeating-linear-gradient(176deg,#d5a06720 0 1px,#0000 2px 7px,#fdf3cc5c 9px 12px),repeating-linear-gradient(176deg,#efd1ae 0 76px,#dea774 78px,#fff2cd 80px);place-items:center;margin:0;padding:16px;font:600 1rem/1.5 ui-rounded,Trebuchet MS,system-ui,sans-serif;display:grid;position:fixed;inset:0;overflow:auto}#evolui-loading[hidden]{display:none}#evolui-loading:not([hidden])~:is(.skip,#app){visibility:hidden}#evolui-loading svg{filter:drop-shadow(0 4px 1px #a361395e)drop-shadow(0 9px 12px #91531c22);width:clamp(82px,min(40vw,27vh),188px);height:auto;margin:auto;display:block}#evolui-loading strong{color:#215850;letter-spacing:-.065em;font-size:clamp(2.4rem,min(14vw,9vh),4.8rem);font-weight:900;line-height:1.1;display:block}#evolui-loading strong span{color:#d48a3f}#evolui-loading p{margin:1.2em 0 0;font-size:clamp(1rem,2vw,1.3rem)}#evolui-loading .groove{background:#ebc398;border-radius:10px;width:min(206px,70vw);height:12px;margin:18px auto 0;overflow:hidden;box-shadow:inset 0 2px 3px #7b3f1a66,0 2px #fff9e8}#evolui-loading .groove:before{content:"";border-radius:inherit;background:linear-gradient(#589785,#317566);width:42%;height:100%;display:block;transform:translate(69%);box-shadow:inset 0 -2px #245c4b77}@media (prefers-reduced-motion:no-preference){html:not([data-motion=off]) #evolui-loading .groove:before{animation:2.2s ease-in-out infinite alternate wooden-slide}}@keyframes wooden-slide{0%{transform:translate(0)}to{transform:translate(138%)}}#evolui-loading form{height:0;margin:0;position:relative}#evolui-loading button{visibility:hidden;font:inherit;color:#fff9e8;cursor:pointer;background:#226558;border:0;border-radius:24px;min-height:50px;margin:16px 0;padding:8px 20px;animation:1ms 14s forwards allow-reload}@keyframes allow-reload{to{visibility:visible}}</style>
+    <noscript><style>#evolui-loading{display:none}</style></noscript>
+    <script type="module" crossorigin src="./assets/index-sLCcLQUB.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CNAGvsgp.css">
+  </head>
+  <body>
+    <div id="evolui-loading">
+      <div>
+        <svg viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+          <defs>
+            <g id="petal">
+              <path d="M100 95 C87 81 74 48 78 31 C81 18 93 10 100 5 C107 10 119 18 122 31 C126 48 113 81 100 95Z" fill="currentColor"/>
+              <path d="M100 83 Q70 34 100 13 Q130 34 100 83Z" fill="none" stroke="#fff3d6" stroke-opacity=".72" stroke-width="2" stroke-dasharray="4 4"/>
+            </g>
+            <radialGradient id="button-grain" cx=".37" cy=".27" r=".7">
+              <stop stop-color="#ffe0a4"/><stop offset="1" stop-color="#d99147"/>
+            </radialGradient>
+          </defs>
+          <use href="#petal" color="#dca03e"/>
+          <use href="#petal" color="#cf8061" transform="rotate(45 100 100)"/>
+          <use href="#petal" color="#819abd" transform="rotate(90 100 100)"/>
+          <use href="#petal" color="#90a76c" transform="rotate(135 100 100)"/>
+          <use href="#petal" color="#4f9084" transform="rotate(180 100 100)"/>
+          <use href="#petal" color="#819abd" transform="rotate(225 100 100)"/>
+          <use href="#petal" color="#c8745d" transform="rotate(270 100 100)"/>
+          <use href="#petal" color="#90a76c" transform="rotate(315 100 100)"/>
+          <circle cx="100" cy="102" r="22" fill="#9b572b"/>
+          <circle cx="100" cy="99" r="21" fill="url(#button-grain)" stroke="#ffe0af" stroke-width="2"/>
+          <circle cx="100" cy="99" r="16" fill="none" stroke="#bc753a"/>
+          <path d="M95 94l10 10m0-10l-10 10" stroke="#91532e" stroke-width="5" stroke-linecap="round"/>
+          <path d="M95 94l10 10m0-10l-10 10" stroke="#fff6d9" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <strong>evolui<span>.</span></strong>
+        <p id="loading-message" role="status" aria-live="polite" aria-atomic="true">Preparando a escola…</p>
+        <div class="groove" aria-hidden="true"></div>
+        <!-- Available even if the initial JavaScript bundle does not arrive. -->
+        <form><button type="submit">Recarregar a escola</button></form>
+      </div>
+    </div>
+    <a href="#main" class="skip">Pular para conteúdo</a>
+    <div id="app" aria-busy="true"></div>
+    <noscript>Ative JavaScript para brincar na escola Evolui.</noscript>
+  </body>
+</html>

@@ -40,6 +40,8 @@ e abra http://localhost:5317.
   por perto. Escolha entre Bolhas, Imitar, Olhar junto, Névoa, Cesta, Sons no ar e Minha vez, sua vez.
   O vídeo não sai do navegador. Também é possível [jogar com mouse ou toque](https://games.dellanio.com/espelho-magico/?simulado).
   Para atualizar `espelho-magico/`, rode `npm ci` no projeto `game-espelho-magico` e depois `.scripts/importar-espelho-magico.sh` na raiz deste site.
+- [**Evoluí**](https://games.dellanio.com/evolui/) tem oito estações na sala 3D e onze cartões no Jardim da Ciranda.
+  Abra a porta verde para ir ao jardim ou escolha uma das 19 atividades na lista. A prancha Minha Voz tem controle de fala próprio.
 
 ## Créditos
 
