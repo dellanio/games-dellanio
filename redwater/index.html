@@ -1663,9 +1663,15 @@ body:has(.touch) {position:fixed;inset:0;width:100%}
   #game.touch #chapter b {font-size:16px}
   #game.touch .bountyPrint {width:5.6cqw;height:5.6cqw;margin:0}
   #game.touch .notices b {padding:0 2px;letter-spacing:-.02em}
+  /* Ranch and Express: long names of two neighbours, each a little further out. */
+  #game.touch .parchment g:nth-of-type(10) .location {transform:translateX(-40px)}
+  #game.touch .parchment g:nth-of-type(11) .location {transform:translateX(40px)}
   #game.touch #menu {gap:4px}
   #game.touch #menu .link {padding:4px;letter-spacing:0}
 }
+
+/* Drawn behind the title and never seen: see first-look.js. */
+.firstLook {position:fixed;inset:0;display:grid;place-items:center;opacity:.01;will-change:opacity;pointer-events:none}
 
 /* Copyright 2016 The Oswald Project Authors (https://github.com/googlefonts/OswaldFont)
 
@@ -2060,5 +2066,5 @@ THE SOFTWARE.
     tag.onload = () => URL.revokeObjectURL(tag.src);
     document.body.append(tag);
   });
-})([["game-3313890fd0.js",2865126],["f/frontier-774b905900.webp",848280],["f/monsoon-29e5318219.webp",419692],["f/backdrop-f1769c3c24.bin",576608],["f/tower-4ebbf6d5e7.bin",351832]])</script>
+})([["game-800258dd3b.js",2866595],["f/frontier-774b905900.webp",848280],["f/monsoon-29e5318219.webp",419692],["f/backdrop-f1769c3c24.bin",576608],["f/tower-4ebbf6d5e7.bin",351832]])</script>
 </body></html>
