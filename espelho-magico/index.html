@@ -7,8 +7,8 @@
     <meta name="theme-color" content="#fff5dc" />
     <link rel="icon" href="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3e%3cdefs%3e%3clinearGradient%20id='a'%20x2='0.6'%20y2='1'%3e%3cstop%20stop-color='%23c7fbfc'/%3e%3cstop%20offset='.65'%20stop-color='%235de3d8'/%3e%3cstop%20offset='1'%20stop-color='%23ffbbbc'/%3e%3c/linearGradient%3e%3c/defs%3e%3ccircle%20cx='30'%20cy='34'%20r='26'%20fill='url(%23a)'%20stroke='%2312677e'%20stroke-width='3'/%3e%3cpath%20fill='none'%20stroke='white'%20stroke-width='5'%20stroke-linecap='round'%20d='M13%2030q2-11%2014-13'/%3e%3cpath%20d='M50%200Q52%2013%2063%2014Q52%2016%2050%2028Q48%2016%2037%2014Q48%2013%2050%200'%20fill='%23ffba42'%20stroke='%23fff9d6'%20stroke-width='2'/%3e%3c/svg%3e" />
     <title>Espelho Mágico</title>
-    <script type="module" crossorigin src="./assets/index-D8yGWgLS.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BpzADsFo.css">
+    <script type="module" crossorigin src="./assets/index-u8OLBtI7.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cy7lDRP3.css">
   </head>
   <body data-state="home">
     <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -52,6 +52,7 @@
     <div class="scenery" aria-hidden="true">
       <img class="garden wide" src="./arte/jardim.webp" alt="" />
       <img class="garden tall" src="./arte/jardim-vertical.webp" alt="" />
+      <img class="room" src="./arte/sala.svg" alt="" />
       <img class="lagoon wide" src="./arte/laguna.webp" alt="" />
       <img class="lagoon tall" src="./arte/laguna-vertical.webp" alt="" />
     </div>
@@ -72,18 +73,32 @@
             <svg aria-hidden="true"><use href="#pause-symbol" /></svg>
           </button>
         </div>
-        <div class="shelf">
-        <button class="arrow" id="prev" aria-label="Brincadeiras anteriores">‹</button>
-        <div class="choices" role="radiogroup" aria-label="Escolha uma brincadeira">
-          <label><input type="radio" name="game" value="bolhas" checked /><img alt="" />Bolhas</label>
-          <label><input type="radio" name="game" value="imitar" /><img alt="" />Imitar</label>
-          <label><input type="radio" name="game" value="encaixe" /><img alt="" />Encaixe</label>
-          <label><input type="radio" name="game" value="nevoa" /><img alt="" />Névoa</label>
-          <label><input type="radio" name="game" value="cesta" /><img alt="" />Cesta</label>
-          <label><input type="radio" name="game" value="sons" /><img alt="" />Sons no ar</label>
-          <label><input type="radio" name="game" value="vez" aria-label="Minha vez, sua vez" /><img alt="" />Minha vez</label>
-        </div>
-        <button class="arrow" id="next" aria-label="Mais brincadeiras">›</button>
+        <div class="picker">
+          <div id="groups" role="group" aria-label="Categorias">
+            <button data-group="classicos" aria-pressed="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2l3.3 6.4 7 1-5 5 1.2 7-6.5-3.3-6.5 3.3 1.2-7-5-5 7-1z" />
+              </svg>
+              Clássicos
+            </button>
+            <button data-group="natureza" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 17Q1 7 12 6Q18 5 21 2Q23 24 7 19M3 22L15 11" />
+              </svg>
+              Natureza
+            </button>
+            <button data-group="casa" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M2 11L12 2L22 11M5 9V21H10V14H14V21H19V9" />
+              </svg>
+              Minha Casa Encantada
+            </button>
+          </div>
+          <div class="shelf">
+            <button class="arrow" id="prev" aria-label="Brincadeiras anteriores">‹</button>
+            <div class="choices" role="radiogroup" aria-label="Escolha uma brincadeira"></div>
+            <button class="arrow" id="next" aria-label="Mais brincadeiras">›</button>
+          </div>
         </div>
         <button class="primary" id="start">
           <svg aria-hidden="true"><use href="#play" /></svg>Jogar
@@ -110,10 +125,10 @@
         <p class="duo">Uma mão de cada pessoa, uma de cada lado.</p>
         <p id="audio-warning" role="status" hidden>Som indisponível. Você pode brincar em silêncio.</p>
         <div class="decisions">
-        <button class="primary" id="action">
-          <svg aria-hidden="true"><use href="#play" /></svg><span></span>
-        </button>
-        <button class="flat" id="again" hidden>Brincar de novo</button>
+          <button class="primary" id="action">
+            <svg aria-hidden="true"><use href="#play" /></svg><span></span>
+          </button>
+          <button class="flat" id="again" hidden>Brincar de novo</button>
         </div>
         <button class="flat" id="try-demo" hidden>Testar sem câmera</button>
         <div class="exits">
@@ -150,6 +165,21 @@
         </svg>
       </button>
     </div>
+    <button
+      id="place"
+      class="round"
+      aria-label="Posicionar na sala"
+      title="Posicionar na sala"
+      aria-pressed="false"
+      hidden
+    >
+      <svg aria-hidden="true" viewBox="0 0 24 24">
+        <path d="M20 10C20 15 12 22 12 22S4 15 4 10a8 8 0 1 1 16 0Z" />
+        <circle cx="12" cy="10" r="3" />
+      </svg>
+    </button>
+    <p id="place-info" role="status" hidden></p>
+    <p id="place-keys" hidden>Use as setas para mover o círculo e Enter para confirmar.</p>
     <div id="goodbye" hidden>
       <span role="status">
         <svg aria-hidden="true" viewBox="0 0 48 48">

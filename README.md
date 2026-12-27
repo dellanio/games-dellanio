@@ -36,8 +36,8 @@ e abra http://localhost:5317.
 - **Terra Brasilis**: hospedado aqui, em `terra-brasilis/` (https://games.dellanio.com/terra-brasilis/). Para atualizar,
   rode `npm run build` no projeto `game-tribes-brazil` e depois `.scripts/importar-terra-brasilis.sh`.
   A capa foi gerada no Codex a partir de capturas do jogo.
-- [**Espelho Mágico**](https://games.dellanio.com/espelho-magico/) reúne sete brincadeiras para jogar com um adulto
-  por perto. Escolha entre Bolhas, Imitar, Encaixe, Névoa, Cesta, Sons no ar e Minha vez, sua vez.
+- [**Espelho Mágico**](https://games.dellanio.com/espelho-magico/) reúne 14 brincadeiras para jogar com um adulto
+  por perto. São sete em **Clássicos**, cinco em **Natureza** e duas em **Minha Casa Encantada**.
   O vídeo não sai do navegador. Também é possível [jogar com mouse ou toque](https://games.dellanio.com/espelho-magico/?simulado).
   Para atualizar `espelho-magico/`, rode `npm ci` no projeto `game-espelho-magico` e depois `.scripts/importar-espelho-magico.sh` na raiz deste site.
 - [**Evoluí**](https://games.dellanio.com/evolui/) tem oito estações na sala 3D e onze cartões no Jardim da Ciranda.
