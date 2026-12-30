@@ -40,8 +40,8 @@ e abra http://localhost:5317.
   por perto. São sete em **Clássicos**, cinco em **Natureza** e duas em **Minha Casa Encantada**.
   O vídeo não sai do navegador. Também é possível [jogar com mouse ou toque](https://games.dellanio.com/espelho-magico/?simulado).
   Para atualizar `espelho-magico/`, rode `npm ci` no projeto `game-espelho-magico` e depois `.scripts/importar-espelho-magico.sh` na raiz deste site.
-- [**Evoluí**](https://games.dellanio.com/evolui/) tem oito estações na sala 3D e onze cartões no Jardim da Ciranda.
-  Abra a porta verde para ir ao jardim ou escolha uma das 19 atividades na lista. A prancha Minha Voz tem controle de fala próprio.
+- [**Evoluí**](https://games.dellanio.com/evolui/) tem oito estações na sala 3D e 35 cartões no Jardim da Ciranda, distribuídos em seis estantes.
+  Abra a porta verde para ir ao jardim ou escolha uma das 43 atividades na lista. O [Atlas](https://games.dellanio.com/evolui/#atlas) reúne 20 jogos e quatro variações. A prancha Minha Voz tem controle de fala próprio.
 
 ## Créditos
 
