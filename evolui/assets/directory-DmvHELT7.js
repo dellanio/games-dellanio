@@ -1,0 +1,22 @@
+import{b as e,x as n}from"./index-DRaRpPXt.js";import{t}from"./birds-B-rsKW4R.js";var r={ninhos:[0,1,`Conta os pássaros e liga a quantidade ao número correspondente.`],tatu:[1,3,`Posiciona o tatu para explorar noções como em cima, embaixo e entre.`],correio:[2,2,`Combina figuras para fazer pedidos, recusar ou pedir ajuda.`],pomares:[3,1,`Compara os pomares e ajusta a quantidade de maçãs para igualar os dois.`],"ponte-numeros":[4,1,`Escolhe as tábuas que faltam para completar a sequência numérica.`],quitanda:[5,1,`Junta moedas e vales para praticar a soma ao pagar uma compra.`],relogio:[6,1,`Move os ponteiros para relacionar horários e atividades do dia.`],mala:[7,3,`Escolhe o que levar na mala de acordo com o tempo.`],oficios:[8,3,`Escolhe ferramentas para relacionar cada objeto à sua função.`],varal:[9,5,`Lembra das pistas e procura a figura que combina com elas.`],palavras:[10,2,`Organiza letras para formar palavras e explorar a escrita.`],sentidos:[11,3,`Explora objetos e identifica suas características pelos sentidos.`],sons:[12,3,`Associa o som à sua origem para descobrir quem está atrás da cortina.`],batuque:[13,4,`Cria e repete batidas para explorar ritmos e sequências.`],sombras:[14,3,`Compara contornos para encontrar a figura que projeta a sombra.`],rampa:[15,3,`Testa formas na rampa e observa quais rolam ou param.`],casa:[16,3,`Escolhe onde guardar os objetos para praticar a organização.`],cena:[17,2,`Escolhe a próxima cena para explorar a sequência da história.`],metades:[18,5,`Combina as partes do bicho para reconhecer a figura inteira.`],retalhos:[19,4,`Combina formas e cores para montar uma paisagem de tecido.`],horta:[20,3,`Compara alimentos inteiros e cortados para reconhecer cada ingrediente.`],finais:[21,2,`Experimenta escolhas e compara dois finais para a mesma história.`],atelie:[22,4,`Repete formas e cores para criar padrões no tecido.`],mudou:[23,5,`Lembra onde estavam os brinquedos e identifica o que mudou de lugar.`]},i=[`Todos`,`Números`,`Comunicação`,`Exploração`,`Criação`,`Memória`,`Pilotos 3D`],a=[`⊞`,`🌉`,`💌`,`🔍`,`🥁`,`🧸`,`🧊`],o=0,s=0,c;function l(l,u,d){c??=matchMedia(`(max-width: 660px)`).matches?3:6,l.className=`atlas-directory`,l.innerHTML=`
+    <div class="ad-title"><h1>O que vamos jogar?</h1>
+      <div aria-hidden="true">${[1,2,0].map(e=>t(e)).join(``)}</div>
+      <span id="ad-count"></span>
+    </div>
+    <nav class="ad-nav" aria-label="Temas"><strong>Temas</strong>
+      ${i.map((e,n)=>`<button data-topic="${n}"><span aria-hidden="true">${a[n]}</span>${e}</button>`).join(``)}
+      ${n()}
+    </nav>
+    <div class="ad-grid"></div>
+    <div class="ad-size" role="group" aria-label="Jogos por página">
+      ${[3,6,12].map(e=>`<button data-size="${e}" aria-label="${e} jogos por página">${e}</button>`).join(``)}
+    </div>
+    <div class="ad-pages">
+      <button id="ad-prev" aria-label="Página anterior">←</button>
+      <span aria-live="polite" id="ad-status"></span>
+      <button id="ad-next" aria-label="Próxima página">→</button>
+    </div>
+    <button class="quiet-button" id="ad-all">Ver todo o acervo</button>`;let f=e=>l.querySelector(e),p=f(`.ad-grid`),m=f(`#ad-prev`),h=f(`#ad-next`),g=l.querySelectorAll(`[data-topic]`),_=l.querySelectorAll(`[data-size]`);function v(){let n=e.filter(({id:e})=>o===6?[`ninhos`,`tatu`,`quitanda`].includes(e):!o||r[e][1]===o),t=Math.ceil(n.length/c);for(let e of g)e.setAttribute(`aria-pressed`,Number(e.dataset.topic)===o);for(let e of _)e.setAttribute(`aria-pressed`,Number(e.dataset.size)===c);f(`#ad-count`).textContent=n.length+` brincadeiras`,f(`#ad-status`).textContent=s+1+` de `+t,m.disabled=s===0,h.disabled=s===t-1,p.replaceChildren();for(let e of n.slice(s*c,(s+1)*c)){let[n,,t]=r[e.id],i=document.createElement(`button`);i.dataset.game=e.id,i.innerHTML=`<span aria-hidden="true" class="ad-pic"><span class="ad-image sheet-${Math.floor(n/12)}"
+        style="background-position:${n%3*50}% ${Math.floor(n%12/3)*100/3}%"></span></span>
+        <strong>${e.title}</strong><span class="ad-go" aria-hidden="true">▶</span>
+        <span class="ad-goal">${t}</span>`,i.onclick=()=>u(e),p.append(i)}}function y(e){s=e,v(),p.firstElementChild.focus({preventScroll:!0}),window.scrollTo(0,0)}for(let e of g)e.onclick=()=>{o=Number(e.dataset.topic),s=0,v()};for(let e of _)e.onclick=()=>{c=Number(e.dataset.size),y(0)};m.onclick=()=>y(s-1),h.onclick=()=>y(s+1),f(`#ad-all`).onclick=d,v()}export{l as directory};
